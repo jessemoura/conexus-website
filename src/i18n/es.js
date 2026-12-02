@@ -477,7 +477,12 @@ export const es = {
     "bellaitaliaTag": "MENÚ DIGITAL • DEMOSTRACIÓN INTERACTIVA",
     "bellaitaliaTitle": "Bella Italia — Pizzería Artesanal",
     "bellaitaliaDesc": "Menú digital interactivo y responsivo para pizzería artesanal y delivery, con selector de pizza mitad y mitad, opciones de bordes rellenos, códigos QR por mesa e integración completa de pedidos por WhatsApp.",
-    "viewDemo": "Ver Demostración ↗"
+    "viewDemo": "Ver Demostración ↗",
+    "viewDemoFull": "Ver Demostración",
+    "eleveTag": "ESTÉTICA Y BIENESTAR • PROYECTO DEMOSTRATIVO",
+    "eleveDesc": "Sitio web premium demostrativo para clínicas de estética y bienestar, con diseño sofisticado y responsivo, presentación de tratamientos, recorrido interactivo e integración con WhatsApp.",
+    "aureaTag": "ODONTOLOGÍA Y SALUD • PROYECTO DEMOSTRATIVO",
+    "aureaDesc": "Sitio web premium demostrativo para clínicas odontológicas, desarrollado para transmitir confianza, presentar especialidades, destacar tecnologías y facilitar el contacto con los pacientes."
   },
   "about": {
     "tag": "SOBRE CONEXUS",
