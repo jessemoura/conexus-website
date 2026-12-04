@@ -327,6 +327,7 @@ export function resolvePortfolioProject(targetElement, href = '') {
   if (path.includes('lumora')) return 'Lumora Cleaning Services';
   if (path.includes('tempero') || path.includes('temperodacasa')) return 'Tempero da Casa';
   if (path.includes('doce-encanto') || path.includes('doceencanto')) return 'Doce Encanto';
+  if (path.includes('brasa-nobre') || path.includes('brasanobre')) return 'Brasa Nobre';
 
   const card = targetElement ? targetElement.closest('[style*="border-radius: 16px"], .card, .portfolio-item') : null;
   if (card) {
@@ -450,6 +451,7 @@ export function initTracking() {
       href.includes('acaivibe.conexus.press') ||
       href.includes('temperodacasa.conexus.press') ||
       href.includes('doceencanto.conexus.press') ||
+      href.includes('brasanobre.conexus.press') ||
       href.includes('osmar-polimentos.conexus.press') ||
       href.includes('osmarpolimentos.conexus.press');
 
@@ -463,6 +465,7 @@ export function initTracking() {
         href.includes('acaivibe') ? 'Açaí Vibe' : 
         href.includes('temperodacasa') ? 'Tempero da Casa' :
         href.includes('doceencanto') ? 'Doce Encanto' : 
+        href.includes('brasanobre') ? 'Brasa Nobre' :
         (href.includes('osmar-polimentos') || href.includes('osmarpolimentos')) ? 'Osmar Polimentos' : 
         'Demonstração'
       );
