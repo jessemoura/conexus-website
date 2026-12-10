@@ -482,7 +482,17 @@ export const es = {
     "eleveTag": "ESTÉTICA Y BIENESTAR • PROYECTO DEMOSTRATIVO",
     "eleveDesc": "Sitio web premium demostrativo para clínicas de estética y bienestar, con diseño sofisticado y responsivo, presentación de tratamientos, recorrido interactivo e integración con WhatsApp.",
     "aureaTag": "ODONTOLOGÍA Y SALUD • PROYECTO DEMOSTRATIVO",
-    "aureaDesc": "Sitio web premium demostrativo para clínicas odontológicas, desarrollado para transmitir confianza, presentar especialidades, destacar tecnologías y facilitar el contacto con los pacientes."
+    "aureaDesc": "Sitio web premium demostrativo para clínicas odontológicas, desarrollado para transmitir confianza, presentar especialidades, destacar tecnologías y facilitar el contacto con los pacientes.",
+    "c12Tag": "APLICACIÓN MÓVIL • PRÓXIMAMENTE EN GOOGLE PLAY",
+    "c12Desc": "Aplicación propia de organización doméstica desarrollada por CONEXUS Digital Solutions. Gestiona ambientes, categorías y tareas recurrentes 100% sin conexión, sin cuenta, en 10 idiomas y con identidad Rosa Bel.",
+    "casadabelTag": "APLICACIONES MÓVILES • PROYECTO PROPIO",
+    "casadabelDesc": "Aplicación propia de organización del hogar desarrollada por CONEXUS Digital Solutions. Ambientes personalizables, recurrencias inteligentes, 10 idiomas (incluido árabe RTL), modo claro/oscuro y privacidad offline.",
+    "casadabelBadge": "Próximamente en Google Play",
+    "casadabelBtnSite": "Visitar Sitio Oficial ↗",
+    "casadabelPlaySoon": "Próximamente en Google Play",
+    "casadabelPrivacy": "Privacidad",
+    "casadabelTerms": "Términos de Uso",
+    "casadabelSupport": "Soporte"
   },
   "about": {
     "tag": "SOBRE CONEXUS",
@@ -2743,7 +2753,19 @@ export const es = {
     "granaBtnCase": "Ver Caso Completo de GRANA",
     "granaBtnPlay": "Google Play ↗",
     "granaCtaText": "¿Listo para convertir la idea u operativa de su empresa en una app?",
-    "granaCtaBtn": "Solicitar Presupuesto de Aplicación"
+    "granaCtaBtn": "Solicitar Presupuesto de Aplicación",
+    "casadabelTag": "APLICACIÓN PROPIA • PRÓXIMAMENTE EN GOOGLE PLAY",
+    "casadabelTitle": "Casa da Bel: Organización Doméstica y Rutina del Hogar",
+    "casadabelDesc": "Aplicación propia desarrollada por CONEXUS Digital Solutions para organizar espacios, categorías y tareas recurrentes diarias con calma, identidad Rosa Bel y privacidad total sin exigir registro.",
+    "casadabelB1": "<strong>100% Offline y Sin Cuenta:</strong> Datos guardados directamente en el dispositivo, sin registro, sin anuncios ni rastreo.",
+    "casadabelB2": "<strong>10 Idiomas y Modo Claro/Oscuro:</strong> Soporte completo para Portugués, Inglés, Español, Francés, Alemán, Italiano, Neerlandés, Polaco, Árabe (RTL) e Hindi.",
+    "casadabelB3": "<strong>Identidad Rosa Bel y Recurrencias:</strong> Espacios ilimitados, biblioteca de tareas y recordatorios locales opcionales.",
+    "casadabelBtnSite": "Visitar Sitio Oficial ↗",
+    "casadabelPlayBadge": "Próximamente en Google Play",
+    "casadabelPrivacy": "Política de Privacidad",
+    "casadabelTerms": "Términos de Uso",
+    "casadabelSupport": "Ayuda y Soporte",
+    "casadabelLegalNote": "Documentos legales oficiales y canal de soporte de la aplicación Casa da Bel."
   },
   "blog": {
     "backToBlog": "← Volver al Blog",
