@@ -492,7 +492,8 @@ export const en = {
     "casadabelPlaySoon": "Coming soon on Google Play",
     "casadabelPrivacy": "Privacy",
     "casadabelTerms": "Terms of Use",
-    "casadabelSupport": "Support"
+    "casadabelSupport": "Support",
+    "casadabelBannerAlt": "Casa da Bel — Home Organization Mobile App developed by CONEXUS Digital Solutions"
   },
   "about": {
     "tag": "ABOUT CONEXUS",

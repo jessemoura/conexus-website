@@ -492,7 +492,8 @@ export const pt = {
     "casadabelPlaySoon": "Em breve na Google Play",
     "casadabelPrivacy": "Privacidade",
     "casadabelTerms": "Termos de Uso",
-    "casadabelSupport": "Suporte"
+    "casadabelSupport": "Suporte",
+    "casadabelBannerAlt": "Casa da Bel — Aplicativo de Organização Doméstica desenvolvido pela CONEXUS Digital Solutions"
   },
   "about": {
     "tag": "SOBRE A CONEXUS",
@@ -1627,18 +1628,6 @@ export const pt = {
       "k23": "Redes Sociais para Empresas: Como Fortalecer sua Marca e Atrair Clientes",
       "k24": "Estratégias práticas de posicionamento e criação de conteúdo para empresas que querem transformar engajamento em oportunidades reais de negócios.",
       "k25": "Websites",
-      "k26": "A Importância de Contratar uma Hospedagem de Qualidade para o Seu Site",
-      "k27": "Descubra como a infraestrutura de hospedagem impacta diretamente a velocidade, segurança e o posicionamento orgânico do seu site no Google.",
-      "k28": "Quer aplicar essas estratégias no seu negócio?",
-      "k29": "Converse com a equipe da CONEXUS e desenvolva o plano digital ideal para sua empresa."
-    },
-    "contato": {
-      "k1": "FALE COM A NOSSA EQUIPE",
-      "k2": "Vamos conversar sobre o seu projeto",
-      "k3": "Estamos prontos para entender as necessidades da sua empresa e propor as melhores soluções em criação de sites, SEO, branding e redes sociais.",
-      "k4": "Atendimento via WhatsApp",
-      "k5": "Nosso canal principal para envio de propostas, tiragem de dúvidas e alinhamento ágil de novos projetos.",
-      "k6": "Iniciar Conversa no WhatsApp",
       "k7": "Contato por E-mail",
       "k8": "Prefere enviar um e-mail detalhado? Escreva diretamente para nossa equipe.",
       "k9": "jesse.ribeiro@conexus.press"
