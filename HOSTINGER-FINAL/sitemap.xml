@@ -5650,6 +5650,14 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://www.conexus.press/abc-encantado/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/abc-encantado/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/abc-encantado/privacy-policy/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.conexus.press/politica-de-privacidade/</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/politica-de-privacidade/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/politica-de-privacidade/?lang=en"/>
