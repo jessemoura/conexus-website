@@ -14,6 +14,11 @@ ErrorDocument 404 /404.html
   # 3. Forçar Canonical Host (non-www -> www.conexus.press)
   RewriteCond %{HTTP_HOST} ^conexus\.press$ [NC]
   RewriteRule ^(.*)$ https://www.conexus.press/$1 [L,R=301]
+
+  # 3B. Redirecionamentos 301 SEO (GRANA -> MONZARI)
+  RewriteRule ^portfolio/grana/?$ https://www.conexus.press/portfolio/monzari/ [L,R=301]
+  RewriteRule ^blog/case-grana-aplicativo-gestao-financeira-google-play/?$ https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/ [L,R=301]
+  RewriteRule ^grana/Case_Grana_CONEXUS/?$ https://www.conexus.press/portfolio/monzari/ [L,R=301]
 </IfModule>
 
 <IfModule mod_headers.c>

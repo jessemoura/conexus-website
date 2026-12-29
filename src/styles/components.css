@@ -1561,7 +1561,9 @@ body.menu-open .whatsapp-float {
 }
 
 [data-theme="light"] .stacked-card.card-grana .stacked-card-num,
-[data-theme="light"] .stacked-card.card-grana .stacked-card-tag {
+[data-theme="light"] .stacked-card.card-grana .stacked-card-tag,
+[data-theme="light"] .stacked-card.card-monzari .stacked-card-num,
+[data-theme="light"] .stacked-card.card-monzari .stacked-card-tag {
   color: #00897B !important;
 }
 
@@ -2246,13 +2248,16 @@ body.menu-open .whatsapp-float {
   color: #21B8F6;
 }
 
-.stacked-card.card-grana {
+.stacked-card.card-grana,
+.stacked-card.card-monzari {
   border-color: rgba(0, 191, 165, 0.45);
   box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.5), 0 0 25px rgba(0, 191, 165, 0.15);
 }
 
 .stacked-card.card-grana .stacked-card-num,
-.stacked-card.card-grana .stacked-card-tag {
+.stacked-card.card-grana .stacked-card-tag,
+.stacked-card.card-monzari .stacked-card-num,
+.stacked-card.card-monzari .stacked-card-tag {
   color: #00BFA5;
 }
 
@@ -2397,7 +2402,8 @@ body.menu-open .whatsapp-float {
     box-shadow: 0 22px 50px rgba(0, 0, 0, 0.75), 0 0 35px rgba(33, 184, 246, 0.35);
   }
 
-  .stacked-card.card-grana:hover {
+  .stacked-card.card-grana:hover,
+  .stacked-card.card-monzari:hover {
     box-shadow: 0 22px 50px rgba(0, 0, 0, 0.75), 0 0 35px rgba(0, 191, 165, 0.35);
   }
 
