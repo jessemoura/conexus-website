@@ -26,7 +26,7 @@
   <noscript>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap">
   </noscript>
-  <link rel="stylesheet" href="/src/styles/components.css?v=20261116.10">
+  <link rel="stylesheet" href="/src/styles/components.css?v=20261229.02">
 
   <!-- Open Graph -->
   <meta property="og:type" content="article">
@@ -478,11 +478,11 @@
         </ul>
         <p class="article-p" data-i18n-html="autoContent.blog_case_monzari.sec1P3">O <strong>MONZARI</strong> nasceu a partir de uma premissa contrária: a melhor ferramenta financeira é aquela que você realmente abre e usa em cinco segundos após tomar um café ou pagar uma conta. A premissa central foi construir uma ferramenta leve, onde registrar uma despesa levasse exatamente dois toques na tela, sem formulários intermináveis ou pedidos de permissão intrusivos.</p>
 
-        <!-- IMAGEM ILUSTRATIVA 1: PANORAMA MENSAL -->
-        <div class="article-media-box">
-          <img src="/assets/images/monzari/01_monzari_dashboard.webp?v=20261229" alt="Tela do Panorama Mensal do aplicativo MONZARI mostrando clareza de saldo e histórico financeiro" width="720" height="1280" style="max-height: 540px; width: auto; margin: 0 auto; object-fit: contain; display: block;" loading="lazy">
-          <div class="article-media-caption" data-i18n="autoContent.blog_case_monzari.cap1">Interface do Panorama Mensal: balanço instantâneo entre receitas, saídas e saldo líquido do mês.</div>
-        </div>
+        <!-- IMAGEM ILUSTRATIVA 1: CONTROLE FINANCEIRO -->
+        <figure class="monzari-article-figure">
+          <img class="monzari-zoomable" src="/assets/images/monzari/monzari-controle-financeiro.webp?v=20261229.02" alt="MONZARI — Controle suas Finanças: saldo atual, receitas e despesas em tempo real" width="1080" height="1080" loading="eager" decoding="async">
+          <figcaption class="article-media-caption" data-i18n="autoContent.blog_case_monzari.cap1">Controle financeiro pessoal no MONZARI: saldo atual, receitas e despesas organizados em tempo real.</figcaption>
+        </figure>
 
         <h2 class="article-h2" data-i18n="autoContent.blog_case_monzari.sec2Title">2. Planejamento de Produto e Arquitetura de Interface</h2>
         <p class="article-p" data-i18n-html="autoContent.blog_case_monzari.sec2P1">A fase de concepção do MONZARI priorizou o que chamamos internamente na CONEXUS de <em>Engenharia Centrada na Rotina</em>. Em vez de adicionar dezenas de gráficos decorativos ou cálculos estatísticos complexos que pouco dizem ao cidadão comum, dividimos o aplicativo em quatro eixos fundamentais de interação:</p>
@@ -493,29 +493,44 @@
         <h3 class="article-h3" data-i18n="autoContent.blog_case_monzari.sec2SubBTitle">B. Registro Ágil de Lançamentos</h3>
         <p class="article-p" data-i18n="autoContent.blog_case_monzari.sec2SubBP">O módulo de lançamentos foi projetado com teclado numérico amplo, categorias essenciais pré-configuradas (Moradia, Alimentação, Transporte, Lazer, Saúde e Outros) e campo de nota opcional. Em menos de três segundos, a movimentação é computada e os saldos são recalculados instantaneamente no armazenamento local.</p>
 
-        <!-- IMAGEM ILUSTRATIVA 2: CATEGORIAS E LANÇAMENTOS -->
-        <div class="article-media-box">
-          <img src="/assets/images/monzari/02_monzari_lancamentos.webp?v=20261229" alt="Interface de Lançamentos e Categorias de despesas do aplicativo MONZARI" width="720" height="1280" style="max-height: 540px; width: auto; margin: 0 auto; object-fit: contain; display: block;" loading="lazy">
-          <div class="article-media-caption" data-i18n="autoContent.blog_case_monzari.cap2">Registro ágil de despesas e receitas: rapidez na categorização para criar o hábito sustentável de controle.</div>
-        </div>
+        <!-- IMAGEM ILUSTRATIVA 2: LANÇAMENTOS RÁPIDOS -->
+        <figure class="monzari-article-figure">
+          <img class="monzari-zoomable" src="/assets/images/monzari/monzari-lancamentos.webp?v=20261229.02" alt="MONZARI — Lançamentos Rápidos: registro de despesas e receitas em poucos segundos" width="1080" height="1080" loading="lazy" decoding="async">
+          <figcaption class="article-media-caption" data-i18n="autoContent.blog_case_monzari.cap2">Lançamentos rápidos: registre receitas e despesas em segundos para manter o hábito sustentável.</figcaption>
+        </figure>
+
+        <h3 class="article-h3" data-i18n="autoContent.blog_case_monzari.sec2SubPlanTitle">C. Planejamento Mensal e Previsibilidade</h3>
+        <p class="article-p" data-i18n="autoContent.blog_case_monzari.sec2SubPlanP">Além do registro diário, o MONZARI permite acompanhar a evolução mês a mês, visualizar despesas recorrentes e manter previsibilidade do orçamento sem planilhas manuais.</p>
+
+        <!-- IMAGEM ILUSTRATIVA 3: PLANEJAMENTO MENSAL -->
+        <figure class="monzari-article-figure">
+          <img class="monzari-zoomable" src="/assets/images/monzari/monzari-planejamento-mensal.webp?v=20261229.02" alt="MONZARI — Planejamento Mensal: controle mensal e previsibilidade financeira" width="1080" height="1080" loading="lazy" decoding="async">
+          <figcaption class="article-media-caption" data-i18n="autoContent.blog_case_monzari.capPlan">Planejamento mensal no MONZARI: clareza sobre compromissos e saldo mês a mês.</figcaption>
+        </figure>
 
         <h3 class="article-h3" data-i18n="autoContent.blog_case_monzari.sec2SubCTitle">C. Metas Financeiras Tangíveis</h3>
         <p class="article-p" data-i18n="autoContent.blog_case_monzari.sec2SubCP">Organizar gastos sem uma meta clara costuma gerar frustração. Por isso, estruturamos uma área exclusiva de objetivos orçamentários. O usuário define o valor desejado (por exemplo, montar uma reserva para emergências ou planejar uma viagem de férias) e acompanha visualmente a barra percentual de conquista à medida que registra economias.</p>
 
-        <!-- IMAGEM ILUSTRATIVA 3: METAS FINANCEIRAS -->
-        <div class="article-media-box">
-          <img src="/assets/images/monzari/04_monzari_recorrencias.webp?v=20261229" alt="Metas orçamentárias no aplicativo MONZARI com indicadores de progresso" width="720" height="1280" style="max-height: 540px; width: auto; margin: 0 auto; object-fit: contain; display: block;" loading="lazy">
-          <div class="article-media-caption" data-i18n="autoContent.blog_case_monzari.cap3">Metas orçamentárias dinâmicas: acompanhamento percentual visual para apoiar objetivos de curto e médio prazo.</div>
-        </div>
+        <!-- IMAGEM ILUSTRATIVA 4: METAS FINANCEIRAS -->
+        <figure class="monzari-article-figure">
+          <img class="monzari-zoomable" src="/assets/images/monzari/monzari-metas.webp?v=20261229.02" alt="MONZARI — Metas Financeiras: acompanhe objetivos como reserva de emergência, viagem e planos pessoais" width="1080" height="1080" loading="lazy" decoding="async">
+          <figcaption class="article-media-caption" data-i18n="autoContent.blog_case_monzari.cap3">Metas financeiras no MONZARI: acompanhe objetivos com indicadores visuais de progresso.</figcaption>
+        </figure>
 
-        <h3 class="article-h3" data-i18n="autoContent.blog_case_monzari.sec2SubDTitle">D. Relatórios Analíticos por Categoria</h3>
-        <p class="article-p" data-i18n="autoContent.blog_case_monzari.sec2SubDP">Visualizar a proporção dos gastos em um gráfico de distribuição permite detectar desvios rapidamente. Se a categoria de alimentação fora de casa ou assinaturas digitais superou o teto planejado, o usuário percebe isso graficamente antes do fechamento do ciclo.</p>
+        <h3 class="article-h3" data-i18n="autoContent.blog_case_monzari.sec2SubDTitle">E. Relatórios Analíticos e Categorias Personalizadas</h3>
+        <p class="article-p" data-i18n="autoContent.blog_case_monzari.sec2SubDP">Visualizar a proporção dos gastos em relatórios gráficos e organizar despesas em categorias personalizadas permite detectar desvios rapidamente antes do fechamento do mês.</p>
 
-        <!-- IMAGEM ILUSTRATIVA 4: RELATÓRIOS E GRÁFICOS -->
-        <div class="article-media-box">
-          <img src="/assets/images/monzari/05_monzari_relatorios.webp?v=20261229" alt="Relatórios analíticos e gráficos de distribuição por categoria no aplicativo MONZARI" width="720" height="1280" style="max-height: 540px; width: auto; margin: 0 auto; object-fit: contain; display: block;" loading="lazy">
-          <div class="article-media-caption" data-i18n="autoContent.blog_case_monzari.cap4">Relatórios analíticos por categoria: tomada de decisão orientada a dados reais de consumo e gastos.</div>
-        </div>
+        <!-- IMAGEM ILUSTRATIVA 5: RELATÓRIOS E GRÁFICOS -->
+        <figure class="monzari-article-figure">
+          <img class="monzari-zoomable" src="/assets/images/monzari/monzari-relatorios.webp?v=20261229.02" alt="MONZARI — Relatórios e Gráficos: análise visual detalhada por categoria" width="1080" height="1080" loading="lazy" decoding="async">
+          <figcaption class="article-media-caption" data-i18n="autoContent.blog_case_monzari.cap4">Relatórios e gráficos por categoria: tomada de decisão orientada a dados reais de consumo.</figcaption>
+        </figure>
+
+        <!-- IMAGEM ILUSTRATIVA 6: CATEGORIAS PERSONALIZADAS -->
+        <figure class="monzari-article-figure">
+          <img class="monzari-zoomable" src="/assets/images/monzari/monzari-categorias.webp?v=20261229.02" alt="MONZARI — Categorias Personalizadas: organize seus gastos do seu jeito" width="1080" height="1080" loading="lazy" decoding="async">
+          <figcaption class="article-media-caption" data-i18n="autoContent.blog_case_monzari.capCat">Categorias personalizadas: organize seus gastos de acordo com a sua realidade.</figcaption>
+        </figure>
 
         <h2 class="article-h2" data-i18n="autoContent.blog_case_monzari.sec3Title">3. Internacionalização: Idiomas e Múltiplas Moedas</h2>
         <p class="article-p" data-i18n="autoContent.blog_case_monzari.sec3P1">A CONEXUS possui atuação conectada entre o Brasil, o Reino Unido e Portugal. Essa identidade global influenciou diretamente o desenvolvimento do MONZARI. Desde o código-fonte inicial, a interface foi preparada com arquitetura de internacionalização (i18n) e suporte a múltiplos sistemas monetários:</p>
@@ -525,8 +540,8 @@
           <li data-i18n-html="autoContent.blog_case_monzari.sec3B3"><strong>Temas de Contraste:</strong> suporte nativo ao modo escuro (Dark Mode) para conforto visual e economia de bateria em painéis OLED/AMOLED.</li>
         </ul>
 
-        <h2 class="article-h2" data-i18n="autoContent.blog_case_monzari.sec4Title">4. Validação em Diferentes Contextos: Testes Práticos em Cinco Países</h2>
-        <p class="article-p" data-i18n-html="autoContent.blog_case_monzari.sec4P1">Antes de submeter o pacote final à Google Play, o aplicativo passou por uma bateria de validação prática de uso em campo. Colaboradores e usuários em rotina real testaram o comportamento da interface em cinco países distintos: <strong>Brasil 🇧🇷</strong>, <strong>Portugal 🇵🇹</strong>, <strong>Reino Unido 🇬🇧</strong>, <strong>Espanha 🇪🇸</strong> e <strong>Itália 🇮🇹</strong>.</p>
+        <h2 class="article-h2" data-i18n="autoContent.blog_case_monzari.sec4Title">4. Validação em Diferentes Contextos e Expansão Internacional</h2>
+        <p class="article-p" data-i18n-html="autoContent.blog_case_monzari.sec4P1">Antes de submeter o pacote final à Google Play, o aplicativo passou por uma bateria de validação prática de uso em campo em cinco países: <strong>Brasil 🇧🇷</strong>, <strong>Portugal 🇵🇹</strong>, <strong>Reino Unido 🇬🇧</strong>, <strong>Espanha 🇪🇸</strong> e <strong>Itália 🇮🇹</strong>. Como parte da expansão internacional do ecossistema, também foram mapeados cenários regionais para <strong>Paquistão (PKR) 🇵🇰</strong> e <strong>Índia (INR) 🇮🇳</strong> para avaliação e preparação de suporte futuro às respectivas moedas no aplicativo.</p>
         <p class="article-p" data-i18n="autoContent.blog_case_monzari.sec4P2">Esse processo de validação empírica não representa uma certificação técnica institucional, mas sim um rigoroso teste de experiência do usuário (UX):</p>
         <ul style="margin: 0 0 1.5rem 1.5rem; color: var(--color-text-secondary); line-height: 1.8;">
           <li data-i18n="autoContent.blog_case_monzari.sec4B1">Observação de fluidez em diferentes aparelhos e tamanhos de tela.</li>
@@ -706,5 +721,37 @@
   </a>
 
   <script type="module" src="/src/js/main.js?v=20261116.10"></script>
+  <div id="monzari-lightbox" class="monzari-lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada da imagem">
+    <div class="monzari-lightbox-inner">
+      <button type="button" id="monzari-lightbox-close" class="monzari-lightbox-close" aria-label="Fechar ampliação">&times;</button>
+      <img id="monzari-lightbox-img" src="" alt="">
+    </div>
+  </div>
+  <script>
+    (function () {
+      var lb = document.getElementById('monzari-lightbox');
+      var lbImg = document.getElementById('monzari-lightbox-img');
+      var closeBtn = document.getElementById('monzari-lightbox-close');
+      if (!lb || !lbImg) return;
+      document.addEventListener('click', function (e) {
+        var img = e.target.closest('.monzari-zoomable');
+        if (img) {
+          lbImg.src = img.currentSrc || img.src;
+          lbImg.alt = img.alt || '';
+          lb.classList.add('is-open');
+          document.body.style.overflow = 'hidden';
+        } else if (e.target === lb || e.target === closeBtn) {
+          lb.classList.remove('is-open');
+          document.body.style.overflow = '';
+        }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && lb.classList.contains('is-open')) {
+          lb.classList.remove('is-open');
+          document.body.style.overflow = '';
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

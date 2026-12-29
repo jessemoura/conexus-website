@@ -2419,6 +2419,121 @@ body.menu-open .whatsapp-float {
     box-shadow: 0 22px 50px rgba(0, 0, 0, 0.75), 0 0 35px rgba(162, 41, 98, 0.35);
   }
 
+/* MONZARI Square Artworks, Lightbox & 7-Country Grid */
+.monzari-article-figure {
+  max-width: 820px;
+  width: 100%;
+  margin: 2rem auto 2.5rem;
+}
+
+.monzari-article-figure img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  display: block;
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+  cursor: zoom-in;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.monzari-article-figure img:hover {
+  transform: translateY(-2px);
+}
+
+.monzari-zoomable {
+  cursor: zoom-in;
+}
+
+.monzari-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(5, 12, 9, 0.9);
+  backdrop-filter: blur(6px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.monzari-lightbox.is-open {
+  display: flex;
+}
+
+.monzari-lightbox-inner {
+  position: relative;
+  max-width: min(92vw, 960px);
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.monzari-lightbox-inner img {
+  max-width: 100%;
+  max-height: 84vh;
+  width: auto;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+.monzari-lightbox-close {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: #0a2e1a;
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.monzari-countries-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.monzari-country-card {
+  flex: 1 1 100%;
+  max-width: 100%;
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 14px;
+  padding: 1.4rem 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .monzari-country-card {
+    flex: 0 0 calc((100% - 1.25rem) / 2);
+    max-width: calc((100% - 1.25rem) / 2);
+  }
+}
+
+@media (min-width: 992px) {
+  .monzari-country-card {
+    flex: 0 0 calc((100% - 3 * 1.25rem) / 4);
+    max-width: calc((100% - 3 * 1.25rem) / 4);
+  }
+}
+
   /* Slide subsequent cards down to uncover hovered card completely */
   .stacked-card:hover~.stacked-card,
   .stacked-card:focus-within~.stacked-card {
