@@ -6497,4 +6497,24 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://www.conexus.press/portfolio/shoplista/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/shoplista/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/shoplista/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/shoplista/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/shoplista/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

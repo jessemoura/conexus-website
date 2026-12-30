@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopLista — Aplicativo de Lista de Compras desenvolvido pela CONEXUS</title>
+  <meta name="description" content="Case de Sucesso: Desenvolvimento e publicação do aplicativo ShopLista pela CONEXUS Digital Solutions. Lista de compras offline, 21 categorias, 10 idiomas (com árabe RTL), histórico e disponibilidade gratuita na Google Play.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.conexus.press/portfolio/shoplista/">
+  <!-- Multilingual SEO hreflang -->
+  <link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/shoplista/">
+  <link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/shoplista/?lang=en">
+  <link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/shoplista/?lang=es">
+  <link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/shoplista/">
+  <link rel="icon" type="image/x-icon" href="/assets/icons/favicon.ico?v=20261024.01">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/conexus-favicon-16x16.png?v=20261024.01">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/conexus-favicon-32x32.png?v=20261024.01">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/conexus-favicon-48x48.png?v=20261024.01">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/conexus-icon-180x180.png?v=20261024.01">
+  <link rel="manifest" href="/manifest.webmanifest?v=20261024.01">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+  </noscript>
+  <link rel="stylesheet" href="/src/styles/components.css?v=20261230.01">
+
+  <!-- ANTI-FOUC THEME DETECTION SCRIPT -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('conexus_theme');
+      const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+      if (savedTheme === 'light' || (!savedTheme && prefersLight)) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <!-- OPEN GRAPH / SOCIAL CARDS -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.conexus.press/portfolio/shoplista/">
+  <meta property="og:title" content="ShopLista — Aplicativo de Lista de Compras desenvolvido pela CONEXUS">
+  <meta property="og:description" content="Conheça o ShopLista: aplicativo gratuito de lista de compras da CONEXUS Digital Solutions com 21 categorias, 10 idiomas, histórico e funcionamento 100% offline.">
+  <meta property="og:image" content="https://www.conexus.press/assets/images/shoplista/shoplista-cover.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="CONEXUS">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ShopLista — Aplicativo de Lista de Compras desenvolvido pela CONEXUS">
+  <meta name="twitter:description" content="Aplicativo gratuito de lista de compras da CONEXUS Digital Solutions com 21 categorias, 10 idiomas e funcionamento offline.">
+  <meta name="twitter:image" content="https://www.conexus.press/assets/images/shoplista/shoplista-cover.webp">
+
+  <!-- DADOS ESTRUTURADOS (JSON-LD) -->
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.conexus.press/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfólio", "item": "https://www.conexus.press/portfolio/" },
+        { "@type": "ListItem", "position": 3, "name": "ShopLista — Aplicativo de Lista de Compras", "item": "https://www.conexus.press/portfolio/shoplista/" }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "ShopLista",
+      "operatingSystem": "Android",
+      "applicationCategory": "ShoppingApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+      "author": { "@type": "Organization", "name": "CONEXUS Digital Solutions", "url": "https://www.conexus.press" },
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.conexus.meucarrinho",
+      "description": "Aplicativo gratuito de lista de compras desenvolvido pela CONEXUS Digital Solutions com 21 categorias, 10 idiomas (incluindo árabe RTL), histórico de compras, backup local em JSON e funcionamento 100% offline."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O aplicativo ShopLista funciona sem internet?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sim. O ShopLista opera 100% offline com banco de dados SQLite local no dispositivo, sem exigir criação de conta ou conexão contínua." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quantos idiomas e categorias o ShopLista oferece?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O ShopLista oferece suporte a 10 idiomas (incluindo árabe com layout RTL), 21 categorias integradas de supermercado e farmácia, além de categorias personalizadas." }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde baixar o aplicativo ShopLista oficial?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O download gratuito está disponível na Google Play Store em https://play.google.com/store/apps/details?id=com.conexus.meucarrinho." }
+        }
+      ]
+    }
+  ]
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (CONEXUS G-04S0NFMW2M) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    window.gtag = gtag;
+    var storedConsent = null;
+    try { storedConsent = localStorage.getItem('conexus_analytics_consent'); } catch (e) {}
+    gtag('consent', 'default', {
+      'analytics_storage': storedConsent === 'granted' ? 'granted' : 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied'
+    });
+    gtag('js', new Date());
+    if (storedConsent === 'granted') {
+      var gaScript = document.createElement('script');
+      gaScript.async = true;
+      gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-04S0NFMW2M';
+      document.head.appendChild(gaScript);
+      gtag('config', 'G-04S0NFMW2M', { send_page_view: true });
+    }
+  </script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="/" class="brand-logo" aria-label="CONEXUS - Página Inicial">
+        <img src="/assets/logos/conexus-logo-primary-transparent.png" alt="CONEXUS" width="144" height="48" loading="eager">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação Principal">
+        <a href="/" class="nav-link" data-i18n="nav.home">Início</a>
+        <a href="/servicos/" class="nav-link" data-i18n="nav.services">Serviços</a>
+        <a href="/sobre/" class="nav-link" data-i18n="nav.about">Sobre</a>
+        <a href="/portfolio/" class="nav-link active" data-i18n="nav.portfolio">Portfólio</a>
+        <a href="/blog/" class="nav-link" data-i18n="nav.blog">Blog</a>
+        <a href="/faq/" class="nav-link" data-i18n="nav.faq">FAQ</a>
+        <a href="/contato/" class="nav-link" data-i18n="nav.contact">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/5541991569590?text=Ol%C3%A1!%20Conheci%20o%20case%20do%20aplicativo%20ShopLista%20pela%20CONEXUS%20e%20gostaria%20de%20conversar%20sobre%20desenvolvimento%20mobile." target="_blank" rel="noopener noreferrer" data-whatsapp-key="homeHero" class="btn btn-primary" data-track="whatsapp_click" data-cta-position="header">
+          <span data-i18n="common.talkToConexus">Falar com a CONEXUS</span>
+        </a>
+
+        <div class="lang-selector-dropdown" id="lang-selector">
+          <button class="lang-btn" id="lang-btn" aria-label="Selecionar Idioma: PT" aria-expanded="false" aria-haspopup="true">
+            <img src="/assets/icons/flags/br.svg" alt="Bandeira do Brasil" class="lang-flag-img lang-active-flag-img" width="20" height="14" loading="eager">
+            <span class="lang-code lang-active-code">PT</span>
+            <svg class="lang-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="lang-menu" id="lang-menu" role="menu" aria-label="Idiomas disponíveis">
+            <button class="lang-option active" data-lang="pt" role="menuitem" aria-selected="true">
+              <img src="/assets/icons/flags/br.svg" alt="Bandeira do Brasil" class="lang-flag-img" width="20" height="14" loading="eager">
+              <span class="lang-option-name">Português</span>
+              <span class="lang-check">✓</span>
+            </button>
+            <button class="lang-option" data-lang="en" role="menuitem" aria-selected="false">
+              <img src="/assets/icons/flags/gb.svg" alt="Flag of the United Kingdom" class="lang-flag-img" width="20" height="14" loading="eager">
+              <span class="lang-option-name">English</span>
+              <span class="lang-check">✓</span>
+            </button>
+            <button class="lang-option" data-lang="es" role="menuitem" aria-selected="false">
+              <img src="/assets/icons/flags/es.svg" alt="Bandera de España" class="lang-flag-img" width="20" height="14" loading="eager">
+              <span class="lang-option-name">Español</span>
+              <span class="lang-check">✓</span>
+            </button>
+          </div>
+        </div>
+
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar Tema Claro/Escuro" title="Alternar Tema">
+          <svg class="sun-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="moon-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+
+        <button id="mobile-toggle" class="mobile-toggle" aria-label="Abrir Menu de Navegação" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" aria-label="Menu Mobile">
+    <a href="/" class="nav-link" data-i18n="nav.home">Início</a>
+    <a href="/servicos/" class="nav-link" data-i18n="nav.services">Serviços</a>
+    <a href="/sobre/" class="nav-link" data-i18n="nav.about">Sobre</a>
+    <a href="/portfolio/" class="nav-link active" data-i18n="nav.portfolio">Portfólio</a>
+    <a href="/blog/" class="nav-link" data-i18n="nav.blog">Blog</a>
+    <a href="/faq/" class="nav-link" data-i18n="nav.faq">FAQ</a>
+    <a href="/contato/" class="nav-link" data-i18n="nav.contact">Contato</a>
+  </div>
+
+  <main>
+    <!-- BREADCRUMB -->
+    <section class="section" style="padding-top: 2rem; padding-bottom: 1rem;">
+      <div class="container">
+        <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: var(--color-text-muted);">
+          <a href="/portfolio/" style="color: var(--color-brand-primary); font-weight: 500; display: inline-flex; align-items: center; gap: 0.35rem;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            <span data-i18n="portfolio.backToPortfolio">Voltar para o Portfólio</span>
+          </a>
+          <span>/</span>
+          <span data-i18n="autoContent.portfolio_shoplista.breadcrumb">ShopLista — Aplicativo de Lista de Compras</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- HERO SECTION -->
+    <section class="section" style="padding-top: 1rem; padding-bottom: 4rem;">
+      <div class="container">
+        <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+          <div style="display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(22, 131, 93, 0.14); color: #10B981; border: 1px solid rgba(22, 131, 93, 0.32); padding: 0.45rem 1.15rem; border-radius: 50px; font-weight: 600; font-size: 0.85rem; margin-bottom: 1.5rem;">
+            <span data-i18n="autoContent.portfolio_shoplista.k1">CASE STUDY • APLICATIVO MOBILE • PROJETO PROPRIETÁRIO CONEXUS</span>
+          </div>
+
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 1.25rem; margin-bottom: 1.25rem;">
+            <img src="/assets/images/shoplista/shoplista-icon.webp?v=20261230" alt="Ícone Oficial do Aplicativo ShopLista" width="108" height="108" style="width: 108px; height: 108px; border-radius: 24px; box-shadow: 0 12px 30px rgba(22, 131, 93, 0.35); border: 2px solid rgba(255, 255, 255, 0.14); display: block;" loading="eager">
+            <h1 class="hero-title" style="font-size: clamp(2.1rem, 4.8vw, 3.2rem); line-height: 1.18; margin: 0;" data-i18n="autoContent.portfolio_shoplista.k2">ShopLista — Aplicativo de Lista de Compras desenvolvido pela CONEXUS</h1>
+          </div>
+
+          <p class="hero-subtitle" style="font-size: 1.18rem; color: var(--color-text-secondary); max-width: 760px; margin: 0 auto 1.5rem; line-height: 1.6;" data-i18n="autoContent.portfolio_shoplista.k3">
+            Do desenvolvimento à Google Play Store: uma solução inteligente, prática e moderna para organizar as compras do dia a dia, criada pela CONEXUS Digital Solutions.
+          </p>
+          <p style="color: var(--color-text-muted); font-size: 1rem; max-width: 680px; margin: 0 auto 2.25rem; line-height: 1.6;" data-i18n="autoContent.portfolio_shoplista.k4">
+            Crie listas personalizadas, organize produtos em 21 categorias, acompanhe suas compras e reutilize listas anteriores. Uma experiência intuitiva, com funcionamento offline e suporte a 10 idiomas.
+          </p>
+
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; align-items: center;">
+            <a href="https://play.google.com/store/apps/details?id=com.conexus.meucarrinho" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.9rem 2rem; font-size: 1rem; display: inline-flex; align-items: center; gap: 0.5rem; background: #16835D !important; border-color: #16835D !important; color: #FFFFFF !important;" data-track="google_play_click" data-cta-position="shoplista_hero">
+              <span data-i18n="autoContent.portfolio_shoplista.k5">Baixar na Google Play ↗</span>
+            </a>
+            <a href="#funcionalidades" class="btn btn-secondary" style="padding: 0.9rem 1.75rem; font-size: 1rem;">
+              <span data-i18n="autoContent.portfolio_shoplista.k6">Conhecer as funcionalidades ↓</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- HORIZONTAL BANNER -->
+        <div style="margin-top: 2.5rem; max-width: 1040px; margin-left: auto; margin-right: auto; border-radius: 20px; overflow: hidden; border: 1px solid rgba(22, 131, 93, 0.35); box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25); background: #072B19;">
+          <img class="monzari-zoomable" src="/assets/images/shoplista/shoplista-banner.webp?v=20261230" alt="Banner oficial do aplicativo ShopLista desenvolvido pela CONEXUS Digital Solutions" width="1600" height="900" style="width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; object-fit: contain;" loading="eager">
+        </div>
+
+        <!-- METADATA BAR + 4 DESTAQUES NUMÉRICOS -->
+        <div style="margin-top: 2.5rem; max-width: 1040px; margin-left: auto; margin-right: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.25rem;">
+          <div style="background: var(--color-surface-elevated); padding: 1.5rem; border-radius: 14px; border: 1px solid rgba(22, 131, 93, 0.3); text-align: center;">
+            <strong style="display: block; font-size: 1.75rem; color: #10B981; margin-bottom: 0.25rem;">10 idiomas</strong>
+            <span style="font-size: 0.9rem; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_shoplista.stat1">Incluindo Árabe com layout RTL</span>
+          </div>
+          <div style="background: var(--color-surface-elevated); padding: 1.5rem; border-radius: 14px; border: 1px solid rgba(22, 131, 93, 0.3); text-align: center;">
+            <strong style="display: block; font-size: 1.75rem; color: #10B981; margin-bottom: 0.25rem;">21 categorias</strong>
+            <span style="font-size: 0.9rem; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_shoplista.stat2">Ícones exclusivos e categorias extras</span>
+          </div>
+          <div style="background: var(--color-surface-elevated); padding: 1.5rem; border-radius: 14px; border: 1px solid rgba(22, 131, 93, 0.3); text-align: center;">
+            <strong style="display: block; font-size: 1.75rem; color: #10B981; margin-bottom: 0.25rem;">100% offline</strong>
+            <span style="font-size: 0.9rem; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_shoplista.stat3">SQLite local sem exigir conta</span>
+          </div>
+          <div style="background: var(--color-surface-elevated); padding: 1.5rem; border-radius: 14px; border: 1px solid rgba(22, 131, 93, 0.3); text-align: center;">
+            <strong style="display: block; font-size: 1.75rem; color: #10B981; margin-bottom: 0.25rem;">100% gratuito</strong>
+            <span style="font-size: 0.9rem; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_shoplista.stat4">Sem anúncios na Google Play</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEMA, OBJETIVOS E SOLUÇÃO -->
+    <section id="projeto" class="section" style="background: var(--color-bg-secondary); padding: 5rem 0;">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2.5rem; max-width: 1040px; margin: 0 auto;">
+          <div style="background: var(--color-surface-elevated); padding: 2.5rem; border-radius: 16px; border: 1px solid var(--color-border-subtle);">
+            <h2 style="font-size: 1.55rem; margin-bottom: 1rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_shoplista.k13">O Problema Identificado</h2>
+            <p style="color: var(--color-text-secondary); line-height: 1.65; margin-bottom: 1rem;" data-i18n="autoContent.portfolio_shoplista.k13_p1">No supermercado ou na farmácia, ninguém quer esperar telas de login carregarem, fechar anúncios em tela cheia ou preencher formulários complexos só para anotar dois itens.</p>
+            <p style="color: var(--color-text-secondary); line-height: 1.65;" data-i18n="autoContent.portfolio_shoplista.k13_p2">Blocos de notas comuns também não resolvem: misturam compras antigas com pendentes, não agrupam por corredores e não permitem reutilizar listas anteriores com agilidade.</p>
+          </div>
+
+          <div style="background: var(--color-surface-elevated); padding: 2.5rem; border-radius: 16px; border: 1px solid var(--color-border-subtle);">
+            <h2 style="font-size: 1.55rem; margin-bottom: 1rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_shoplista.k14">A Solução Desenvolvida pela CONEXUS</h2>
+            <p style="color: var(--color-text-secondary); line-height: 1.65; margin-bottom: 1rem;" data-i18n="autoContent.portfolio_shoplista.k14_p1">O ShopLista abre direto na lista de compras ativa, com banco SQLite local, inclusão consecutiva inteligente, histórico automático de sessões e zero dependência de internet.</p>
+            <ul style="list-style: none; padding: 0; margin: 0; color: var(--color-text-secondary); display: flex; flex-direction: column; gap: 0.65rem; font-size: 0.95rem;">
+              <li data-i18n-html="autoContent.portfolio_shoplista.k14_b1">✓ <strong>Abertura instantânea:</strong> comece a digitar itens em segundos, sem login.</li>
+              <li data-i18n-html="autoContent.portfolio_shoplista.k14_b2">✓ <strong>Inclusão em lote e sugestões:</strong> digite quantidades naturais como "3 bananas" ou cole vários itens.</li>
+              <li data-i18n-html="autoContent.portfolio_shoplista.k14_b3">✓ <strong>Temas Light e Dark:</strong> conforto visual em qualquer ambiente de compra.</li>
+              <li data-i18n-html="autoContent.portfolio_shoplista.k14_b4">✓ <strong>Backup local em JSON:</strong> exporte, compartilhe por texto e restaure sem depender de nuvem.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FUNCIONALIDADES COM ARTES VERTICAIS EM CONTAINERS PORTRAIT (SEM CORTES) -->
+    <section id="funcionalidades" class="section" style="padding: 5rem 0;">
+      <div class="container">
+        <div style="text-align: center; max-width: 760px; margin: 0 auto 4rem;">
+          <span class="badge" style="margin-bottom: 0.75rem; display: inline-block;" data-i18n="autoContent.portfolio_shoplista.k15_badge">ENGENHARIA MOBILE &amp; UX</span>
+          <h2 style="font-size: clamp(1.9rem, 3.8vw, 2.6rem); margin-bottom: 1rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_shoplista.k15">Funcionalidades Pensadas para o Supermercado</h2>
+          <p style="color: var(--color-text-secondary); font-size: 1.05rem; line-height: 1.6;" data-i18n="autoContent.portfolio_shoplista.k15_sub">Cada tela foi projetada para uso com uma mão só, leitura nítida e zero distração. Clique em qualquer imagem para ampliar.</p>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 3.5rem; max-width: 1040px; margin: 0 auto;">
+          <!-- 01 -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2.5rem; align-items: center; background: var(--color-surface-elevated); padding: 2.5rem; border-radius: 20px; border: 1px solid var(--color-border-subtle);">
+            <div>
+              <span style="font-size: 0.8rem; font-weight: 700; color: #10B981; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.5rem;" data-i18n="autoContent.portfolio_shoplista.f1_tag">01 • LISTA ATIVA</span>
+              <h3 style="font-size: 1.7rem; margin-bottom: 1rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_shoplista.f1_title">Criação e Organização de Listas</h3>
+              <p style="color: var(--color-text-secondary); line-height: 1.65;" data-i18n="autoContent.portfolio_shoplista.f1_desc">Adicione produtos consecutivamente com sugestões do catálogo interno e do seu histórico, detecção automática de duplicidade e compartilhamento rápido da lista formatada por texto.</p>
+            </div>
+            <div style="max-width: 320px; width: 100%; margin: 0 auto; border-radius: 18px; overflow: hidden; box-shadow: 0 12px 30px rgba(0,0,0,0.28);">
+              <img class="monzari-zoomable" src="/assets/images/shoplista/shoplista-lista-compras.webp?v=20261230" alt="Tela principal da lista de compras no aplicativo ShopLista" width="1080" height="1920" style="width: 100%; height: auto; aspect-ratio: 9 / 16; display: block;" loading="lazy">
+            </div>
+          </div>
+
+          <!-- 02 -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2.5rem; align-items: center; background: var(--color-surface-elevated); padding: 2.5rem; border-radius: 20px; border: 1px solid var(--color-border-subtle);">
+            <div style="order: 2;">
+              <span style="font-size: 0.8rem; font-weight: 700; color: #10B981; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.5rem;" data-i18n="autoContent.portfolio_shoplista.f2_tag">02 • DURANTE AS COMPRAS</span>
+              <h3 style="font-size: 1.7rem; margin-bottom: 1rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_shoplista.f2_title">Marcação de Produtos com Um Toque</h3>
+              <p style="color: var(--color-text-secondary); line-height: 1.65;" data-i18n="autoContent.portfolio_shoplista.f2_desc">Ao tocar em um item, ele sai imediatamente de Produtos Pendentes e vai para Marcados Recentemente — com opção de desfazer na hora ou readicionar com um toque (+).</p>
+            </div>
+            <div style="max-width: 320px; width: 100%; margin: 0 auto; border-radius: 18px; overflow: hidden; box-shadow: 0 12px 30px rgba(0,0,0,0.28); order: 1;">
+              <img class="monzari-zoomable" src="/assets/images/shoplista/shoplista-marcar-produtos.webp?v=20261230" alt="Marcação de produtos comprados no ShopLista" width="1080" height="1920" style="width: 100%; height: auto; aspect-ratio: 9 / 16; display: block;" loading="lazy">
+            </div>
+          </div>
+
+          <!-- 03 -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2.5rem; align-items: center; background: var(--color-surface-elevated); padding: 2.5rem; border-radius: 20px; border: 1px solid var(--color-border-subtle);">
+            <div>
+              <span style="font-size: 0.8rem; font-weight: 700; color: #10B981; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.5rem;" data-i18n="autoContent.portfolio_shoplista.f3_tag">03 • REUTILIZAÇÃO &amp; HISTÓRICO</span>
+              <h3 style="font-size: 1.7rem; margin-bottom: 1rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_shoplista.f3_title">Múltiplas Listas e Histórico de Compras</h3>
+              <p style="color: var(--color-text-secondary); line-height: 1.65;" data-i18n="autoContent.portfolio_shoplista.f3_desc">Mantenha listas separadas para Supermercado, Farmácia, Churrasco ou Viagem, consulte sessões anteriores no Histórico e reutilize listas inteiras com um toque.</p>
+            </div>
+            <div style="max-width: 320px; width: 100%; margin: 0 auto; border-radius: 18px; overflow: hidden; box-shadow: 0 12px 30px rgba(0,0,0,0.28);">
+              <img class="monzari-zoomable" src="/assets/images/shoplista/shoplista-historico.webp?v=20261230" alt="Histórico de compras e reutilização de listas no ShopLista" width="1080" height="1920" style="width: 100%; height: auto; aspect-ratio: 9 / 16; display: block;" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 IDIOMAS DO SHOPLISTA -->
+    <section class="section" style="background: var(--color-bg-secondary); padding: 5rem 0;">
+      <div class="container">
+        <div style="background: var(--color-surface-elevated); border: 1px solid var(--color-border-subtle); border-radius: 24px; padding: 3.5rem 2rem; max-width: 1040px; margin: 0 auto;">
+          <div style="text-align: center; max-width: 740px; margin: 0 auto 2.5rem;">
+            <span class="badge" style="background: rgba(22, 131, 93, 0.14); color: #10B981; margin-bottom: 0.75rem; display: inline-block;" data-i18n="autoContent.portfolio_shoplista.lang_badge">INTERNACIONALIZAÇÃO NATIVA</span>
+            <h2 style="font-size: clamp(1.8rem, 3.5vw, 2.4rem); margin-bottom: 1rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_shoplista.lang_title">10 Idiomas Disponíveis no Aplicativo</h2>
+            <p style="color: var(--color-text-secondary); font-size: 1.02rem; line-height: 1.65;" data-i18n="autoContent.portfolio_shoplista.lang_sub">O ShopLista oferece tradução completa da interface e das categorias em 10 idiomas, com suporte técnico nativo a leitura da direita para a esquerda (RTL) para o idioma árabe:</p>
+          </div>
+
+          <div class="shoplista-langs-grid">
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/br.svg" alt="Português do Brasil" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Português (BR)</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/gb.svg" alt="English" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>English</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/es.svg" alt="Español" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Español</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/fr.svg" alt="Français" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Français</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/de.svg" alt="Deutsch" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Deutsch</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/it.svg" alt="Italiano" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Italiano</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/nl.svg" alt="Nederlands" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Nederlands</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/pl.svg" alt="Polski" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Polski</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/sa.svg" alt="Árabe (RTL)" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>العربية (RTL)</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/in.svg" alt="Hindi" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>हिन्दी (Hindi)</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA PREMIUM (IMAGENS VERTICAIS EM GRID RESPONSIVO COM AMPLIAÇÃO) -->
+    <section class="section" style="padding: 5rem 0;">
+      <div class="container">
+        <div style="text-align: center; max-width: 760px; margin: 0 auto 3.5rem;">
+          <span class="badge" style="margin-bottom: 0.75rem; display: inline-block;" data-i18n="autoContent.portfolio_shoplista.gal_badge">GALERIA OFICIAL DO SHOPLISTA</span>
+          <h2 style="font-size: clamp(1.8rem, 3.5vw, 2.4rem); margin-bottom: 1rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_shoplista.gal_title">Explore Cada Recurso em Alta Nitidez</h2>
+          <p style="color: var(--color-text-secondary); font-size: 1.02rem;" data-i18n="autoContent.portfolio_shoplista.gal_sub">Toque ou clique em qualquer tela para visualizar em tamanho ampliado.</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 2rem; max-width: 1080px; margin: 0 auto;">
+          <figure style="margin: 0; background: var(--color-surface-elevated); border-radius: 18px; overflow: hidden; border: 1px solid var(--color-border-subtle); box-shadow: var(--shadow-sm);">
+            <img class="monzari-zoomable" src="/assets/images/shoplista/shoplista-minhas-listas.webp?v=20261230" alt="Criação de múltiplas listas personalizadas no ShopLista" width="1080" height="1920" style="width:100%;height:auto;aspect-ratio:9/16;display:block;" loading="lazy">
+            <figcaption style="padding: 0.9rem 1rem; text-align: center; font-size: 0.9rem; font-weight: 600; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_shoplista.cap_listas">Múltiplas Listas e Modelos</figcaption>
+          </figure>
+          <figure style="margin: 0; background: var(--color-surface-elevated); border-radius: 18px; overflow: hidden; border: 1px solid var(--color-border-subtle); box-shadow: var(--shadow-sm);">
+            <img class="monzari-zoomable" src="/assets/images/shoplista/shoplista-categorias.webp?v=20261230" alt="Organização em 21 categorias integradas no ShopLista" width="1080" height="1920" style="width:100%;height:auto;aspect-ratio:9/16;display:block;" loading="lazy">
+            <figcaption style="padding: 0.9rem 1rem; text-align: center; font-size: 0.9rem; font-weight: 600; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_shoplista.cap_cats">21 Categorias de Supermercado</figcaption>
+          </figure>
+          <figure style="margin: 0; background: var(--color-surface-elevated); border-radius: 18px; overflow: hidden; border: 1px solid var(--color-border-subtle); box-shadow: var(--shadow-sm);">
+            <img class="monzari-zoomable" src="/assets/images/shoplista/shoplista-idiomas.webp?v=20261230" alt="Suporte multilíngue em 10 idiomas no ShopLista" width="1080" height="1920" style="width:100%;height:auto;aspect-ratio:9/16;display:block;" loading="lazy">
+            <figcaption style="padding: 0.9rem 1rem; text-align: center; font-size: 0.9rem; font-weight: 600; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_shoplista.cap_idiomas">10 Idiomas (com Árabe RTL)</figcaption>
+          </figure>
+          <figure style="margin: 0; background: var(--color-surface-elevated); border-radius: 18px; overflow: hidden; border: 1px solid var(--color-border-subtle); box-shadow: var(--shadow-sm);">
+            <img class="monzari-zoomable" src="/assets/images/shoplista/shoplista-offline.webp?v=20261230" alt="Funcionamento 100% offline no aplicativo ShopLista" width="1080" height="1920" style="width:100%;height:auto;aspect-ratio:9/16;display:block;" loading="lazy">
+            <figcaption style="padding: 0.9rem 1rem; text-align: center; font-size: 0.9rem; font-weight: 600; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_shoplista.cap_offline">Funcionamento 100% Offline</figcaption>
+          </figure>
+          <figure style="margin: 0; background: var(--color-surface-elevated); border-radius: 18px; overflow: hidden; border: 1px solid var(--color-border-subtle); box-shadow: var(--shadow-sm);">
+            <img class="monzari-zoomable" src="/assets/images/shoplista/shoplista-organizacao.webp?v=20261230" alt="Organização inteligente de compras no ShopLista" width="1080" height="1920" style="width:100%;height:auto;aspect-ratio:9/16;display:block;" loading="lazy">
+            <figcaption style="padding: 0.9rem 1rem; text-align: center; font-size: 0.9rem; font-weight: 600; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_shoplista.cap_org">Organização Inteligente</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- LINK PARA O ARTIGO DO BLOG + CTA COMERCIAL -->
+    <section class="section" style="padding: 4rem 0; background: var(--color-bg-secondary);">
+      <div class="container">
+        <div style="max-width: 960px; margin: 0 auto 3rem; background: var(--color-surface-elevated); border: 1px solid var(--color-border-subtle); border-radius: 20px; padding: 2.5rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap;">
+          <div style="max-width: 560px;">
+            <span style="font-size: 0.8rem; font-weight: 700; color: #10B981; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.5rem;" data-i18n="autoContent.portfolio_shoplista.blog_tag">ARTIGO COMPLETO NO BLOG</span>
+            <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_shoplista.blog_title">ShopLista: como a CONEXUS desenvolveu seu app de lista de compras</h3>
+            <p style="color: var(--color-text-secondary); font-size: 0.95rem; line-height: 1.6; margin: 0;" data-i18n="autoContent.portfolio_shoplista.blog_desc">Confira os bastidores de arquitetura offline, 21 categorias, internacionalização e publicação na Google Play.</p>
+          </div>
+          <a href="/blog/case-shoplista-aplicativo-lista-de-compras/" class="btn btn-secondary" style="font-size: 0.95rem; padding: 0.75rem 1.5rem; white-space: nowrap;">
+            <span data-i18n="autoContent.portfolio_shoplista.blog_btn">Ler Artigo Completo →</span>
+          </a>
+        </div>
+
+        <div style="background: var(--color-surface-elevated); border-radius: 24px; padding: 3.5rem 2rem; border: 1px solid rgba(22, 131, 93, 0.3); text-align: center; max-width: 960px; margin: 0 auto;">
+          <h2 style="font-size: clamp(1.7rem, 3.8vw, 2.5rem); margin-bottom: 1rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_shoplista.k19">Quer desenvolver um aplicativo exclusivo para sua empresa?</h2>
+          <p style="font-size: 1.05rem; color: var(--color-text-secondary); max-width: 660px; margin: 0 auto 2rem;" data-i18n="autoContent.portfolio_shoplista.comm_desc">A CONEXUS Digital Solutions projeta, desenvolve e publica aplicativos Android sob medida com foco em usabilidade real e conformidade com a Google Play.</p>
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <a href="https://wa.me/5541991569590?text=Ol%C3%A1!%20Vi%20o%20case%20do%20aplicativo%20ShopLista%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20aplicativo." target="_blank" rel="noopener noreferrer" data-whatsapp-key="serviceAppDev" class="btn btn-primary" style="padding: 0.9rem 2rem;" data-track="whatsapp_click" data-cta-position="shoplista_case_bottom">
+              <span data-i18n="autoContent.portfolio_shoplista.k20">Solicitar Orçamento de Aplicativo</span>
+            </a>
+            <a href="/servicos/desenvolvimento-de-aplicativos/" class="btn btn-secondary" style="padding: 0.9rem 2rem;">
+              <span data-i18n="autoContent.portfolio_shoplista.comm_btn_service">Ver Serviço de Aplicativos ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 CONEXUS. Todos os direitos reservados.</span>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="/politica-de-privacidade/" style="color: var(--color-text-muted);" data-i18n="footer.privacy">Política de Privacidade</a>
+          <a href="/termos-de-uso/" style="color: var(--color-text-muted);" data-i18n="footer.terms">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="monzari-lightbox" class="monzari-lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada da imagem">
+    <div class="monzari-lightbox-inner">
+      <button type="button" id="monzari-lightbox-close" class="monzari-lightbox-close" aria-label="Fechar ampliação">&times;</button>
+      <img id="monzari-lightbox-img" src="" alt="">
+    </div>
+  </div>
+  <script>
+    (function () {
+      var lb = document.getElementById('monzari-lightbox');
+      var lbImg = document.getElementById('monzari-lightbox-img');
+      var closeBtn = document.getElementById('monzari-lightbox-close');
+      if (!lb || !lbImg) return;
+      document.addEventListener('click', function (e) {
+        var img = e.target.closest('.monzari-zoomable');
+        if (img) {
+          lbImg.src = img.currentSrc || img.src;
+          lbImg.alt = img.alt || '';
+          lb.classList.add('is-open');
+          document.body.style.overflow = 'hidden';
+        } else if (e.target === lb || e.target === closeBtn) {
+          lb.classList.remove('is-open');
+          document.body.style.overflow = '';
+        }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && lb.classList.contains('is-open')) {
+          lb.classList.remove('is-open');
+          document.body.style.overflow = '';
+        }
+      });
+    })();
+  </script>
+  <script type="module" src="/src/js/main.js?v=20261116.10"></script>
+</body>
+</html>
