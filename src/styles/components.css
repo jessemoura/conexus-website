@@ -2566,8 +2566,8 @@ body.menu-open .whatsapp-float {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.5rem;
-  max-width: 940px;
-  margin: 1.75rem auto 0;
+  max-width: 900px;
+  margin: 1.5rem auto 0;
   align-items: center;
   justify-items: center;
 }
@@ -2591,11 +2591,11 @@ body.menu-open .whatsapp-float {
 }
 
 .shoplista-showcase-item.is-banner {
-  max-width: 850px;
+  max-width: 650px;
 }
 
 .shoplista-showcase-item.is-square {
-  max-width: 360px;
+  max-width: 350px;
 }
 
 .shoplista-showcase-item img {
@@ -2606,11 +2606,11 @@ body.menu-open .whatsapp-float {
 }
 
 .shoplista-phone-frame {
-  max-width: 240px;
+  max-width: 220px;
   width: 100%;
   margin: 0 auto;
-  border-radius: 26px;
-  padding: 7px;
+  border-radius: 24px;
+  padding: 6px;
   background: #0b1410;
   border: 2px solid rgba(244, 196, 48, 0.42);
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
@@ -2621,19 +2621,19 @@ body.menu-open .whatsapp-float {
   height: auto;
   aspect-ratio: 684 / 1380;
   object-fit: contain;
-  border-radius: 19px;
+  border-radius: 18px;
   display: block;
 }
 
 .shoplista-portrait-figure {
-  max-width: 240px;
+  max-width: 220px;
   width: 100%;
   margin: 1.5rem auto 1.75rem;
   text-align: center;
 }
 
 .shoplista-portrait-figure.is-promo {
-  max-width: 320px;
+  max-width: 280px;
 }
 
 .shoplista-portrait-figure img {
@@ -2655,7 +2655,7 @@ body.menu-open .whatsapp-float {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1.25rem;
-  max-width: 980px;
+  max-width: 880px;
   margin: 0 auto;
   justify-items: center;
 }
@@ -2668,11 +2668,11 @@ body.menu-open .whatsapp-float {
 
 .shoplista-gallery-card {
   width: 100%;
-  max-width: 230px;
+  max-width: 205px;
   margin: 0;
   background: var(--color-surface-elevated);
   border-radius: 16px;
-  padding: 0.75rem 0.75rem 0;
+  padding: 0.7rem 0.7rem 0;
   border: 1px solid var(--color-border-subtle);
   box-shadow: var(--shadow-sm);
   display: flex;
@@ -2682,7 +2682,7 @@ body.menu-open .whatsapp-float {
 
 .shoplista-gallery-img-wrap {
   width: 100%;
-  max-width: 205px;
+  max-width: 180px;
   border-radius: 12px;
   overflow: hidden;
   background: #042817;
