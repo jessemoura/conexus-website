@@ -2655,7 +2655,7 @@ body.menu-open .whatsapp-float {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1.25rem;
-  max-width: 880px;
+  max-width: 1040px;
   margin: 0 auto;
   justify-items: center;
 }
@@ -2668,11 +2668,11 @@ body.menu-open .whatsapp-float {
 
 .shoplista-gallery-card {
   width: 100%;
-  max-width: 205px;
+  max-width: 248px;
   margin: 0;
   background: var(--color-surface-elevated);
   border-radius: 16px;
-  padding: 0.7rem 0.7rem 0;
+  padding: 0.65rem 0.65rem 0;
   border: 1px solid var(--color-border-subtle);
   box-shadow: var(--shadow-sm);
   display: flex;
@@ -2682,11 +2682,11 @@ body.menu-open .whatsapp-float {
 
 .shoplista-gallery-img-wrap {
   width: 100%;
-  max-width: 180px;
+  max-width: 100%;
   border-radius: 12px;
   overflow: hidden;
   background: #042817;
-  aspect-ratio: 684 / 1380;
+  aspect-ratio: 1 / 1;
   display: flex;
   align-items: center;
   justify-content: center;
