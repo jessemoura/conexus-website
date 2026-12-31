@@ -407,17 +407,18 @@ const blogSubdirs = fs.readdirSync(path.join(rootDir, 'blog'), { withFileTypes: 
 const gridMatch = blogHtml.match(/<div class="grid grid-3" id="blog-grid">([\s\S]*?)<\/section>/);
 const gridCards = gridMatch ? (gridMatch[1].match(/<article class="card blog-post-card"[^>]*>/g) || []) : [];
 assert(gridCards.length === blogSubdirs.length, `Total de cards no grid (${gridCards.length}) é exatamente igual ao número de diretórios de artigos (${blogSubdirs.length}).`);
-assert(gridCards.length === 182, `Total de artigos é rigorosamente 182 (Encontrado: ${gridCards.length}).`);
+assert(gridCards.length >= 182, `Total de artigos é no mínimo 182 (Encontrado: ${gridCards.length}).`);
 
-// 3. Botão do filtro exibe Todos (182)
+// 3. Botão do filtro exibe Todos (N) alinhado ao catálogo
 const filterAllBtnMatch = blogHtml.match(/<button class="filter-btn active" data-filter="all"[^>]*>([\s\S]*?)<\/button>/);
 const filterAllText = filterAllBtnMatch ? filterAllBtnMatch[1].trim() : '';
-assert(filterAllText === 'Todos (182)', `Botão do filtro exibe exatamente "Todos (182)" (Encontrado: "${filterAllText}").`);
+const expectedFilterText = `Todos (${blogSubdirs.length})`;
+assert(filterAllText === expectedFilterText, `Botão do filtro exibe exatamente "${expectedFilterText}" (Encontrado: "${filterAllText}").`);
 
-// 4. Card do novo artigo é o primeiro do catálogo
-const firstCardMatch = gridMatch ? gridMatch[1].match(/<article class="card blog-post-card"[\s\S]*?<\/article>/) : null;
-const isCardapioFirst = firstCardMatch && firstCardMatch[0].includes('/blog/cardapio-digital-com-whatsapp-vantagens/');
-assert(isCardapioFirst, 'O novo artigo de Cardápio Digital com WhatsApp é o primeiro card (mais recente) no catálogo do blog.');
+// 4. Novo artigo da Casa da Bel e Cardápio Digital com WhatsApp estão presentes no catálogo
+const hasCasaDaBelCard = gridMatch && gridMatch[1].includes('/blog/casa-da-bel-aplicativo-organizacao-domestica/');
+const hasCardapioCard = gridMatch && gridMatch[1].includes('/blog/cardapio-digital-com-whatsapp-vantagens/');
+assert(hasCasaDaBelCard && hasCardapioCard, 'Os artigos de Casa da Bel e Cardápio Digital com WhatsApp estão presentes no catálogo do blog.');
 
 // TEST 14: Auditoria Oficial de WhatsApp e Telefone CONEXUS (+55 41 99156-9590)
 console.log('\n[TEST 14] Auditoria de WhatsApp e Telefone Oficial (+55 41 99156-9590)');

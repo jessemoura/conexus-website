@@ -117,8 +117,8 @@ export function syncBlogCatalog() {
             </div>
           </article>\n`;
 
-      // Insere no topo do grid
-      blogHtml = blogHtml.replace(gridMarker + '\n', gridMarker + '\n\n' + newCardHtml);
+      // Insere no topo do grid (compatível com LF e CRLF)
+      blogHtml = blogHtml.replace(gridMarker, gridMarker + '\n\n' + newCardHtml);
       console.log(`[sync-blog-catalog] Artigo "${slug}" inserido no topo do catálogo.`);
     }
   }
