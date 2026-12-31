@@ -328,6 +328,8 @@ export function resolvePortfolioProject(targetElement, href = '') {
   if (path.includes('tempero') || path.includes('temperodacasa')) return 'Tempero da Casa';
   if (path.includes('doce-encanto') || path.includes('doceencanto')) return 'Doce Encanto';
   if (path.includes('brasa-nobre') || path.includes('brasanobre')) return 'Brasa Nobre';
+  if (path.includes('estetica.conexus.press')) return 'ÉLEVÉ Estética Avançada';
+  if (path.includes('odontologia.conexus.press')) return 'Auréa Odontologia';
 
   const card = targetElement ? targetElement.closest('[style*="border-radius: 16px"], .card, .portfolio-item') : null;
   if (card) {
@@ -453,7 +455,9 @@ export function initTracking() {
       href.includes('doceencanto.conexus.press') ||
       href.includes('brasanobre.conexus.press') ||
       href.includes('osmar-polimentos.conexus.press') ||
-      href.includes('osmarpolimentos.conexus.press');
+      href.includes('osmarpolimentos.conexus.press') ||
+      href.includes('estetica.conexus.press') ||
+      href.includes('odontologia.conexus.press');
 
     if (isDemoLink && !isWhatsApp && !isMailto) {
       const demoName = resolveRequestedModel(interactive) || (
@@ -466,7 +470,9 @@ export function initTracking() {
         href.includes('temperodacasa') ? 'Tempero da Casa' :
         href.includes('doceencanto') ? 'Doce Encanto' : 
         href.includes('brasanobre') ? 'Brasa Nobre' :
-        (href.includes('osmar-polimentos') || href.includes('osmarpolimentos')) ? 'Osmar Polimentos' : 
+        (href.includes('osmar-polimentos') || href.includes('osmarpolimentos')) ? 'Osmar Polimentos' :
+        href.includes('estetica.conexus.press') ? 'ÉLEVÉ Estética Avançada' :
+        href.includes('odontologia.conexus.press') ? 'Auréa Odontologia' :
         'Demonstração'
       );
       sendGA4Event('conexus_demo_click', {

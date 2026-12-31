@@ -4596,3 +4596,231 @@ select:focus {
   filter: none !important;
   box-shadow: none !important;
 }
+
+
+/* =============================================================
+   STANDARDIZED PROPRIETARY APP CARDS (MONZARI, CASA DA BEL, SHOPLISTA)
+   ============================================================= */
+.stacked-card-media.stacked-card-media--app16x9 {
+  aspect-ratio: 16 / 9;
+  padding: 0;
+}
+
+.stacked-card-media.stacked-card-media--app16x9 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.app-portfolio-card {
+  background: var(--color-surface-elevated);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.app-portfolio-card--monzari {
+  border: 1px solid rgba(0, 191, 165, 0.38);
+  box-shadow: 0 4px 20px rgba(0, 191, 165, 0.12);
+}
+
+.app-portfolio-card--casadabel {
+  border: 1px solid rgba(162, 41, 98, 0.38);
+  box-shadow: 0 4px 20px rgba(162, 41, 98, 0.12);
+}
+
+.app-portfolio-card--shoplista {
+  border: 1px solid rgba(22, 131, 93, 0.42);
+  box-shadow: 0 4px 20px rgba(22, 131, 93, 0.14);
+}
+
+.app-portfolio-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-portfolio-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.app-portfolio-card-body {
+  padding: 1.5rem 1.75rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.app-portfolio-card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 0.85rem;
+}
+
+.app-portfolio-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.app-portfolio-card-identity {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.app-portfolio-card-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.app-portfolio-card-tag {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: block;
+  line-height: 1.3;
+  margin-bottom: 0.15rem;
+}
+
+.app-portfolio-card-title {
+  font-size: 1.35rem;
+  margin: 0;
+  color: var(--color-text-main);
+  line-height: 1.25;
+}
+
+.app-portfolio-card-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+  line-height: 1.3;
+}
+
+.app-portfolio-card-desc {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin: 0 0 1.35rem;
+  flex-grow: 1;
+}
+
+.app-portfolio-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: auto;
+}
+
+.app-portfolio-card-actions .btn,
+.app-portfolio-card-status {
+  width: 100%;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+/* Casa da Bel Case Study & Accent */
+.casadabel-accent {
+  color: #F472B6;
+}
+
+[data-theme="light"] .casadabel-accent {
+  color: #A22962 !important;
+}
+
+.casadabel-phone-frame {
+  max-width: 220px;
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 24px;
+  padding: 6px;
+  background: #2b1320;
+  border: 2px solid rgba(230, 107, 162, 0.45);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.25);
+}
+
+.casadabel-phone-frame img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 412 / 915;
+  object-fit: contain;
+  border-radius: 18px;
+  display: block;
+}
+
+.casadabel-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  max-width: 1040px;
+  margin: 0 auto;
+  justify-items: center;
+}
+
+@media (min-width: 992px) {
+  .casadabel-gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.casadabel-gallery-card {
+  width: 100%;
+  max-width: 248px;
+  margin: 0;
+  background: var(--color-surface-elevated);
+  border-radius: 16px;
+  padding: 0.65rem 0.65rem 0;
+  border: 1px solid rgba(162, 41, 98, 0.28);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.casadabel-gallery-img-wrap {
+  width: 100%;
+  max-width: 180px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #FFF6FB;
+  aspect-ratio: 412 / 915;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.casadabel-gallery-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}

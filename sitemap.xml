@@ -32,6 +32,14 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.conexus.press/abc-encantado/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/abc-encantado/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/abc-encantado/privacy-policy/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.conexus.press/blog/</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/?lang=en"/>
@@ -482,6 +490,36 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/casa-da-bel-aplicativo-organizacao-domestica/"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.conexus.press/blog/case-atthos-comex-site-institucional-comercio-exterior/</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-atthos-comex-site-institucional-comercio-exterior/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-atthos-comex-site-institucional-comercio-exterior/?lang=en"/>
@@ -572,32 +610,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/"/>
-    <lastmod>2026-10-24</lastmod>
+    <loc>https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/"/>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=en</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/"/>
-    <lastmod>2026-10-24</lastmod>
+    <loc>https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/"/>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=es</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/"/>
-    <lastmod>2026-10-24</lastmod>
+    <loc>https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-grana-aplicativo-gestao-financeira-google-play/"/>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -692,6 +730,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/"/>
+    <lastmod>2026-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/"/>
+    <lastmod>2026-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-monzari-aplicativo-gestao-financeira-google-play/"/>
+    <lastmod>2026-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.conexus.press/blog/case-nikki-studio-identidade-visual-plataforma-estetica-uk/</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-nikki-studio-identidade-visual-plataforma-estetica-uk/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-nikki-studio-identidade-visual-plataforma-estetica-uk/?lang=en"/>
@@ -718,6 +786,36 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-nikki-studio-identidade-visual-plataforma-estetica-uk/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-nikki-studio-identidade-visual-plataforma-estetica-uk/"/>
     <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/"/>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5650,14 +5748,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.conexus.press/abc-encantado/privacy-policy/</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/abc-encantado/privacy-policy/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/abc-encantado/privacy-policy/"/>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.conexus.press/politica-de-privacidade/</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/politica-de-privacidade/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/politica-de-privacidade/?lang=en"/>
@@ -5744,6 +5834,36 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/atthos-comex/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/atthos-comex/"/>
     <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/portfolio/casadabel/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/casadabel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/casadabel/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/casadabel/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/casadabel/"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/portfolio/casadabel/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/casadabel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/casadabel/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/casadabel/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/casadabel/"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/portfolio/casadabel/?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/casadabel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/casadabel/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/casadabel/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/casadabel/"/>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5898,32 +6018,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.conexus.press/portfolio/monzari/</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/monzari/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/monzari/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/monzari/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/monzari/"/>
-    <lastmod>2026-10-24</lastmod>
+    <loc>https://www.conexus.press/portfolio/grana/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/grana/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/grana/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/grana/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/grana/"/>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.conexus.press/portfolio/monzari/?lang=en</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/monzari/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/monzari/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/monzari/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/monzari/"/>
-    <lastmod>2026-10-24</lastmod>
+    <loc>https://www.conexus.press/portfolio/grana/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/grana/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/grana/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/grana/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/grana/"/>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.conexus.press/portfolio/monzari/?lang=es</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/monzari/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/monzari/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/monzari/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/monzari/"/>
-    <lastmod>2026-10-24</lastmod>
+    <loc>https://www.conexus.press/portfolio/grana/?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/grana/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/grana/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/grana/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/grana/"/>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5988,6 +6108,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.conexus.press/portfolio/monzari/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/monzari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/monzari/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/monzari/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/monzari/"/>
+    <lastmod>2026-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/portfolio/monzari/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/monzari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/monzari/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/monzari/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/monzari/"/>
+    <lastmod>2026-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/portfolio/monzari/?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/monzari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/monzari/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/monzari/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/monzari/"/>
+    <lastmod>2026-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.conexus.press/portfolio/nikki-studio/</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/nikki-studio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/nikki-studio/?lang=en"/>
@@ -6014,6 +6164,36 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/nikki-studio/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/nikki-studio/"/>
     <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/portfolio/shoplista/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/shoplista/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/shoplista/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/shoplista/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/shoplista/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/portfolio/shoplista/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/shoplista/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/shoplista/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/shoplista/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/shoplista/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.conexus.press/portfolio/shoplista/?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/shoplista/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/shoplista/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/shoplista/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/shoplista/"/>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6494,26 +6674,6 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/termos-de-uso/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/termos-de-uso/"/>
     <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.conexus.press/portfolio/shoplista/</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/shoplista/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/shoplista/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/shoplista/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/shoplista/"/>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.conexus.press/blog/case-shoplista-aplicativo-lista-de-compras/"/>
-    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

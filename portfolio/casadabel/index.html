@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa da Bel — Aplicativo de Organização Doméstica desenvolvido pela CONEXUS</title>
+  <meta name="description" content="Case de Sucesso: Desenvolvimento do aplicativo Casa da Bel pela CONEXUS Digital Solutions. Organização doméstica por ambientes, biblioteca de 100 tarefas, agenda, recorrências, 10 idiomas e funcionamento 100% offline.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.conexus.press/portfolio/casadabel/">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.conexus.press/portfolio/casadabel/">
+  <link rel="alternate" hreflang="en" href="https://www.conexus.press/portfolio/casadabel/?lang=en">
+  <link rel="alternate" hreflang="es" href="https://www.conexus.press/portfolio/casadabel/?lang=es">
+  <link rel="alternate" hreflang="x-default" href="https://www.conexus.press/portfolio/casadabel/">
+  <link rel="icon" type="image/x-icon" href="/assets/icons/favicon.ico?v=20261024.01">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/conexus-favicon-16x16.png?v=20261024.01">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/conexus-favicon-32x32.png?v=20261024.01">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/conexus-favicon-48x48.png?v=20261024.01">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/conexus-icon-180x180.png?v=20261024.01">
+  <link rel="manifest" href="/manifest.webmanifest?v=20261024.01">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+  </noscript>
+  <link rel="stylesheet" href="/src/styles/components.css?v=20261231.01">
+
+  <!-- ANTI-FOUC THEME DETECTION SCRIPT -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('conexus_theme');
+      const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+      if (savedTheme === 'light' || (!savedTheme && prefersLight)) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+      const urlParams = new URLSearchParams(window.location.search);
+      const lang = urlParams.get('lang');
+      if (lang && (lang === 'en' || lang === 'es')) {
+        const canonical = document.querySelector('link[rel="canonical"]');
+        if (canonical) canonical.setAttribute('href', canonical.getAttribute('href').split('?')[0] + '?lang=' + lang);
+      }
+    })();
+  </script>
+
+  <!-- OPEN GRAPH / SOCIAL CARDS -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.conexus.press/portfolio/casadabel/">
+  <meta property="og:title" content="Casa da Bel — Aplicativo de Organização Doméstica desenvolvido pela CONEXUS">
+  <meta property="og:description" content="Conheça a Casa da Bel: aplicativo gratuito de organização doméstica da CONEXUS Digital Solutions com ambientes, biblioteca de 100 tarefas, agenda, 10 idiomas e funcionamento offline.">
+  <meta property="og:image" content="https://www.conexus.press/assets/images/casadabel/casa-da-bel-banner-16x9.webp?v=20261231">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:site_name" content="CONEXUS">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Casa da Bel — Aplicativo de Organização Doméstica desenvolvido pela CONEXUS">
+  <meta name="twitter:description" content="Aplicativo gratuito de organização doméstica da CONEXUS Digital Solutions com ambientes, recorrências, 10 idiomas e funcionamento offline.">
+  <meta name="twitter:image" content="https://www.conexus.press/assets/images/casadabel/casa-da-bel-banner-16x9.webp?v=20261231">
+
+  <!-- DADOS ESTRUTURADOS (JSON-LD) -->
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.conexus.press/" },
+        { "@type": "ListItem", "position": 2, "name": "Portfólio", "item": "https://www.conexus.press/portfolio/" },
+        { "@type": "ListItem", "position": 3, "name": "Casa da Bel — Aplicativo de Organização Doméstica", "item": "https://www.conexus.press/portfolio/casadabel/" }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Casa da Bel",
+      "operatingSystem": "Android",
+      "applicationCategory": "LifestyleApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+      "author": { "@type": "Organization", "name": "CONEXUS Digital Solutions", "url": "https://www.conexus.press" },
+      "url": "https://casadabel.conexus.press/",
+      "description": "Aplicativo gratuito de organização doméstica desenvolvido pela CONEXUS Digital Solutions com ambientes personalizáveis, biblioteca de 100 tarefas, agenda diária, semanal e mensal, recorrências inteligentes, 10 idiomas (incluindo árabe RTL), Light e Dark Mode e funcionamento 100% offline."
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O aplicativo Casa da Bel funciona sem internet?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sim. O Casa da Bel funciona 100% offline com banco de dados SQLite local no dispositivo, sem exigir criação de conta, login ou conexão contínua." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais recursos de organização a Casa da Bel oferece?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O aplicativo oferece organização por ambientes (com 12 modelos e criação ilimitada), biblioteca de 100 tarefas sugeridas, 10 categorias iniciais, agenda diária, semanal e mensal, recorrências inteligentes, lembretes locais opcionais e acompanhamento de progresso." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quantos idiomas e temas estão disponíveis na Casa da Bel?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O Casa da Bel conta com 10 idiomas (incluindo árabe com suporte RTL), modos Light, Dark e Sistema, 7 paletas de cores (com Rosa Bel como padrão), 3 fontes e 3 tamanhos de texto." }
+        }
+      ]
+    }
+  ]
+  </script>
+
+  <!-- Google tag (gtag.js) - Google Analytics 4 (CONEXUS G-04S0NFMW2M) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    window.gtag = gtag;
+    var storedConsent = null;
+    try { storedConsent = localStorage.getItem('conexus_analytics_consent'); } catch (e) {}
+    gtag('consent', 'default', {
+      'analytics_storage': storedConsent === 'granted' ? 'granted' : 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied'
+    });
+    gtag('js', new Date());
+    if (storedConsent === 'granted') {
+      var gaScript = document.createElement('script');
+      gaScript.async = true;
+      gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-04S0NFMW2M';
+      document.head.appendChild(gaScript);
+      gtag('config', 'G-04S0NFMW2M', { send_page_view: true });
+    }
+  </script>
+</head>
+<body data-i18n-page="portfolio_casadabel">
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="/" class="brand-logo" aria-label="CONEXUS - Página Inicial">
+        <img src="/assets/logos/conexus-logo-primary-transparent.png" alt="CONEXUS" width="144" height="48" loading="eager">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação Principal">
+        <a href="/" class="nav-link" data-i18n="nav.home">Início</a>
+        <a href="/servicos/" class="nav-link" data-i18n="nav.services">Serviços</a>
+        <a href="/sobre/" class="nav-link" data-i18n="nav.about">Sobre</a>
+        <a href="/portfolio/" class="nav-link active" data-i18n="nav.portfolio">Portfólio</a>
+        <a href="/blog/" class="nav-link" data-i18n="nav.blog">Blog</a>
+        <a href="/faq/" class="nav-link" data-i18n="nav.faq">FAQ</a>
+        <a href="/contato/" class="nav-link" data-i18n="nav.contact">Contato</a>
+
+        <div class="header-social-links">
+          <a href="https://www.linkedin.com/in/jesse-ribeiro-a49666409/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon-link" data-track="social_click" data-cta-position="header_linkedin">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#0A66C2"/><path d="M7.12 18.5H4.55V10.2H7.12V18.5ZM5.83 9.07C5.01 9.07 4.35 8.4 4.35 7.59C4.35 6.78 5.01 6.12 5.83 6.12C6.65 6.12 7.31 6.78 7.31 7.59C7.31 8.4 6.65 9.07 5.83 9.07ZM19.65 18.5H17.08V14.47C17.08 13.51 17.06 12.28 15.74 12.28C14.4 12.28 14.2 13.33 14.2 14.4V18.5H11.63V10.2H14.1V11.33H14.13C14.47 10.68 15.31 10 16.55 10C19.14 10 19.62 11.7 19.62 13.92V18.5H19.65Z" fill="#FFFFFF"/></svg>
+          </a>
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon-link" data-track="social_click" data-cta-position="header_instagram">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="igGradBadge_header" x1="100%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#833AB4"/><stop offset="35%" stop-color="#C13584"/><stop offset="65%" stop-color="#E1306C"/><stop offset="85%" stop-color="#FD1D1D"/><stop offset="100%" stop-color="#F77737"/></linearGradient></defs><rect width="24" height="24" rx="5.5" fill="url(#igGradBadge_header)"/><rect x="5.5" y="5.5" width="13" height="13" rx="3.5" stroke="#FFFFFF" stroke-width="1.8" fill="none"/><circle cx="12" cy="12" r="3.2" stroke="#FFFFFF" stroke-width="1.8" fill="none"/><circle cx="15.8" cy="8.2" r="1" fill="#FFFFFF"/></svg>
+          </a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/5541991569590?text=Ol%C3%A1!%20Vi%20o%20case%20do%20aplicativo%20Casa%20da%20Bel%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer" data-whatsapp-key="serviceAppDev" class="btn btn-primary" data-track="whatsapp_click" data-cta-position="header">
+          <span data-i18n="common.talkToConexus">Falar com a CONEXUS</span>
+        </a>
+        <div class="lang-selector-dropdown" id="lang-selector">
+          <button class="lang-btn" id="lang-btn" aria-label="Selecionar Idioma: PT" aria-expanded="false" aria-haspopup="true">
+            <img src="/assets/icons/flags/br.svg" alt="Bandeira do Brasil" class="lang-flag-img lang-active-flag-img" width="20" height="14" loading="eager">
+            <span class="lang-code lang-active-code">PT</span>
+            <svg class="lang-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="lang-menu" id="lang-menu" role="menu" aria-label="Idiomas disponíveis">
+            <button class="lang-option active" data-lang="pt" role="menuitem" aria-selected="true">
+              <img src="/assets/icons/flags/br.svg" alt="Português" class="lang-flag-img" width="20" height="14">
+              <span class="lang-option-name">Português</span>
+            </button>
+            <button class="lang-option" data-lang="en" role="menuitem" aria-selected="false">
+              <img src="/assets/icons/flags/gb.svg" alt="English" class="lang-flag-img" width="20" height="14">
+              <span class="lang-option-name">English</span>
+            </button>
+            <button class="lang-option" data-lang="es" role="menuitem" aria-selected="false">
+              <img src="/assets/icons/flags/es.svg" alt="Español" class="lang-flag-img" width="20" height="14">
+              <span class="lang-option-name">Español</span>
+            </button>
+          </div>
+        </div>
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar Tema Claro/Escuro">
+          <svg class="sun-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="moon-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <button id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Abrir Menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <nav aria-label="Menu Mobile">
+      <a href="/" class="mobile-nav-link" data-i18n="nav.home">Início</a>
+      <a href="/servicos/" class="mobile-nav-link" data-i18n="nav.services">Serviços</a>
+      <a href="/sobre/" class="mobile-nav-link" data-i18n="nav.about">Sobre</a>
+      <a href="/portfolio/" class="mobile-nav-link active" data-i18n="nav.portfolio">Portfólio</a>
+      <a href="/blog/" class="mobile-nav-link" data-i18n="nav.blog">Blog</a>
+      <a href="/faq/" class="mobile-nav-link" data-i18n="nav.faq">FAQ</a>
+      <a href="/contato/" class="mobile-nav-link" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div style="margin-top: 1rem;">
+      <a href="https://wa.me/5541991569590?text=Ol%C3%A1!%20Vi%20o%20case%20do%20aplicativo%20Casa%20da%20Bel%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer" data-whatsapp-key="serviceAppDev" class="btn btn-primary" style="width: 100%;" data-track="whatsapp_click" data-cta-position="mobile_menu" data-i18n="common.talkToConexus">Falar com a CONEXUS</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- CASE HERO -->
+    <section class="section" style="padding-top: 4.5rem; padding-bottom: 3rem;">
+      <div class="container">
+        <div style="margin-bottom: 1.5rem;">
+          <a href="/portfolio/" class="btn btn-secondary" style="font-size: 0.9rem; padding: 0.5rem 1rem;" data-i18n="autoContent.portfolio_casadabel.k1">← Voltar ao Portfólio</a>
+        </div>
+
+        <div style="max-width: 960px; margin: 0 auto; text-align: center;">
+          <div style="display: inline-flex; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem; flex-wrap: wrap; justify-content: center;">
+            <img src="/assets/images/casadabel/casadabel-app-icon.webp?v=20261210" alt="Ícone Oficial do Aplicativo Casa da Bel" width="56" height="56" style="border-radius: 14px; box-shadow: 0 4px 16px rgba(162, 41, 98, 0.25);">
+            <span class="badge casadabel-accent" style="background: rgba(162, 41, 98, 0.14); border: 1px solid rgba(162, 41, 98, 0.35);" data-i18n="autoContent.portfolio_casadabel.k2">APLICATIVO MOBILE • EM BREVE NA GOOGLE PLAY</span>
+          </div>
+
+          <h1 class="hero-title" style="font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1.15; margin-bottom: 1.25rem;" data-i18n="autoContent.portfolio_casadabel.k3">Casa da Bel — Seu lar, sua rotina.</h1>
+          <p class="hero-subtitle" style="font-size: 1.12rem; color: var(--color-text-secondary); line-height: 1.65; max-width: 780px; margin: 0 auto 2rem;" data-i18n="autoContent.portfolio_casadabel.k4">Aplicativo gratuito de organização doméstica desenvolvido pela CONEXUS Digital Solutions. Gerencie ambientes, tarefas recorrentes, biblioteca com 100 sugestões e agenda diária, semanal e mensal com identidade Rosa Bel e funcionamento 100% offline.</p>
+
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; align-items: center;">
+            <span style="padding: 0.9rem 1.75rem; font-size: 1rem; display: inline-flex; align-items: center; gap: 0.5rem; border-radius: 12px; font-weight: 700; background: rgba(162, 41, 98, 0.14); border: 1px solid rgba(162, 41, 98, 0.35);" class="casadabel-accent" data-i18n="autoContent.portfolio_casadabel.k5">Em breve na Google Play (com.conexus.casadabel)</span>
+            <a href="https://casadabel.conexus.press/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.9rem 1.85rem; font-size: 1rem; background: #A22962 !important; border-color: #A22962 !important; color: #FFFFFF !important;" data-i18n="autoContent.portfolio_casadabel.k6">Acessar Site Oficial ↗</a>
+            <a href="#funcionalidades" class="btn btn-secondary" style="padding: 0.9rem 1.75rem; font-size: 1rem;" data-i18n="autoContent.portfolio_casadabel.k7">Conhecer as funcionalidades ↓</a>
+          </div>
+        </div>
+
+        <!-- SHOWCASE BANNER 16:9 -->
+        <div style="max-width: 820px; margin: 2rem auto 0; border-radius: 16px; overflow: hidden; border: 1px solid rgba(162, 41, 98, 0.35); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22); background: #FCE3EC;">
+          <img class="monzari-zoomable" src="/assets/images/casadabel/casa-da-bel-banner-16x9.webp?v=20261231" alt="Casa da Bel — Aplicativo de Organização Doméstica com identidade Rosa Bel" width="1200" height="675" loading="eager" style="width: 100%; height: auto; display: block;">
+        </div>
+
+        <!-- 4 DESTAQUES NUMÉRICOS -->
+        <div style="margin-top: 1.75rem; max-width: 1040px; margin-left: auto; margin-right: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem;">
+          <div style="background: var(--color-surface-elevated); padding: 1.25rem; border-radius: 14px; border: 1px solid rgba(162, 41, 98, 0.35); text-align: center;">
+            <strong class="casadabel-accent" style="display: block; font-size: 1.65rem; margin-bottom: 0.2rem;" data-i18n="autoContent.portfolio_casadabel.stat1_num">100 tarefas</strong>
+            <span style="font-size: 0.9rem; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_casadabel.stat1_desc">Biblioteca oficial de sugestões</span>
+          </div>
+          <div style="background: var(--color-surface-elevated); padding: 1.25rem; border-radius: 14px; border: 1px solid rgba(162, 41, 98, 0.35); text-align: center;">
+            <strong class="casadabel-accent" style="display: block; font-size: 1.65rem; margin-bottom: 0.2rem;" data-i18n="autoContent.portfolio_casadabel.stat2_num">10 idiomas</strong>
+            <span style="font-size: 0.9rem; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_casadabel.stat2_desc">Incluindo Árabe com layout RTL</span>
+          </div>
+          <div style="background: var(--color-surface-elevated); padding: 1.25rem; border-radius: 14px; border: 1px solid rgba(162, 41, 98, 0.35); text-align: center;">
+            <strong class="casadabel-accent" style="display: block; font-size: 1.65rem; margin-bottom: 0.2rem;" data-i18n="autoContent.portfolio_casadabel.stat3_num">7 paletas</strong>
+            <span style="font-size: 0.9rem; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_casadabel.stat3_desc">Rosa Bel padrão + Light e Dark Mode</span>
+          </div>
+          <div style="background: var(--color-surface-elevated); padding: 1.25rem; border-radius: 14px; border: 1px solid rgba(162, 41, 98, 0.35); text-align: center;">
+            <strong class="casadabel-accent" style="display: block; font-size: 1.65rem; margin-bottom: 0.2rem;" data-i18n="autoContent.portfolio_casadabel.stat4_num">100% offline</strong>
+            <span style="font-size: 0.9rem; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_casadabel.stat4_desc">SQLite local sem conta e sem anúncios</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OBJETIVO E IDENTIDADE ROSA BEL -->
+    <section id="projeto" class="section" style="background: var(--color-bg-secondary); padding: 3.5rem 0;">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; max-width: 1040px; margin: 0 auto;">
+          <div style="background: var(--color-surface-elevated); padding: 2rem; border-radius: 16px; border: 1px solid var(--color-border-subtle);">
+            <h2 style="font-size: 1.5rem; margin-bottom: 0.85rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_casadabel.obj_title">Objetivo do Aplicativo</h2>
+            <p style="color: var(--color-text-secondary); line-height: 1.65; margin-bottom: 0.85rem;" data-i18n="autoContent.portfolio_casadabel.obj_p1">A rotina da casa envolve pequenas tarefas diárias, limpezas semanais e manutenções mensais que facilmente se acumulam quando dependem apenas da memória ou de anotações soltas.</p>
+            <p style="color: var(--color-text-secondary); line-height: 1.65; margin: 0;" data-i18n="autoContent.portfolio_casadabel.obj_p2">A Casa da Bel nasceu para transformar o cuidado com o lar em um fluxo leve, acolhedor e previsível: sem exigir cadastro, sem anúncios invasivos e funcionando integralmente sem internet.</p>
+          </div>
+
+          <div style="background: var(--color-surface-elevated); padding: 2rem; border-radius: 16px; border: 1px solid var(--color-border-subtle);">
+            <h2 style="font-size: 1.5rem; margin-bottom: 0.85rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_casadabel.id_title">Identidade Visual Rosa Bel &amp; Personalização</h2>
+            <p style="color: var(--color-text-secondary); line-height: 1.65; margin-bottom: 0.85rem;" data-i18n="autoContent.portfolio_casadabel.id_p1">Projetada com a paleta autoral Rosa Bel (#A22962 / #FFF6FB), a interface combina clareza tipográfica e conforto visual tanto em Light Mode quanto em Dark Mode.</p>
+            <ul style="list-style: none; padding: 0; margin: 0; color: var(--color-text-secondary); display: flex; flex-direction: column; gap: 0.55rem; font-size: 0.95rem;">
+              <li data-i18n-html="autoContent.portfolio_casadabel.id_b1">✓ <strong>7 paletas de cores:</strong> Rosa Bel como padrão + 6 paletas CONEXUS.</li>
+              <li data-i18n-html="autoContent.portfolio_casadabel.id_b2">✓ <strong>Tipografia adaptável:</strong> 3 famílias de fonte (Inter, Manrope e Roboto) e 3 tamanhos de texto.</li>
+              <li data-i18n-html="autoContent.portfolio_casadabel.id_b3">✓ <strong>Temas Light, Dark e Sistema:</strong> conforto visual em qualquer horário.</li>
+              <li data-i18n-html="autoContent.portfolio_casadabel.id_b4">✓ <strong>Perfil opcional:</strong> personalize com nome e foto sem criar conta online.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FUNCIONALIDADES REAIS COM CAPTURAS EM LIGHT MODE -->
+    <section id="funcionalidades" class="section" style="padding: 3.5rem 0;">
+      <div class="container">
+        <div style="text-align: center; max-width: 760px; margin: 0 auto 2.5rem;">
+          <span class="badge casadabel-accent" style="background: rgba(162, 41, 98, 0.14); margin-bottom: 0.6rem; display: inline-block;" data-i18n="autoContent.portfolio_casadabel.feat_badge">FUNCIONALIDADES VERIFICADAS • LIGHT MODE</span>
+          <h2 style="font-size: clamp(1.85rem, 3.6vw, 2.5rem); margin-bottom: 0.75rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_casadabel.feat_title">Cada Tela Pensada para a Rotina da Casa</h2>
+          <p style="color: var(--color-text-secondary); font-size: 1.02rem; line-height: 1.6; margin: 0;" data-i18n="autoContent.portfolio_casadabel.feat_sub">Capturas reais do aplicativo Casa da Bel em modo Light. Clique em qualquer tela para ampliar.</p>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 2rem; max-width: 1040px; margin: 0 auto;">
+          <!-- 01: HOJE & LEMBRETES -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: center; background: var(--color-surface-elevated); padding: 2rem 2.25rem; border-radius: 20px; border: 1px solid var(--color-border-subtle);">
+            <div>
+              <span class="casadabel-accent" style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.4rem;" data-i18n="autoContent.portfolio_casadabel.f1_tag">01 • TELA HOJE &amp; TAREFAS RECORRENTES</span>
+              <h3 style="font-size: 1.6rem; margin-bottom: 0.85rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_casadabel.f1_title">Foco no Dia, Recorrências e Lembretes</h3>
+              <p style="color: var(--color-text-secondary); line-height: 1.65; margin: 0;" data-i18n="autoContent.portfolio_casadabel.f1_desc">Visualize as tarefas previstas para hoje com barra de progresso diário, filtre por ambiente, crie tarefas recorrentes e ative lembretes locais opcionais (desativados por padrão) para não esquecer cuidados importantes.</p>
+            </div>
+            <div class="casadabel-phone-frame">
+              <img class="monzari-zoomable" src="/assets/images/casadabel/casadabel-tela-hoje.webp?v=20261231" alt="Captura real da tela Hoje no aplicativo Casa da Bel em Light Mode" width="412" height="915" loading="lazy">
+            </div>
+          </div>
+
+          <!-- 02: MINHA CASA (AMBIENTES) -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: center; background: var(--color-surface-elevated); padding: 2rem 2.25rem; border-radius: 20px; border: 1px solid var(--color-border-subtle);">
+            <div style="order: 2;">
+              <span class="casadabel-accent" style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.4rem;" data-i18n="autoContent.portfolio_casadabel.f2_tag">02 • MINHA CASA</span>
+              <h3 style="font-size: 1.6rem; margin-bottom: 0.85rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_casadabel.f2_title">Organização Doméstica por Ambientes</h3>
+              <p style="color: var(--color-text-secondary); line-height: 1.65; margin: 0;" data-i18n="autoContent.portfolio_casadabel.f2_desc">Cadastre quantos ambientes precisar a partir de 12 modelos prontos ou personalizados (Cozinha, Sala, Quarto, Banheiro, Lavanderia, Varanda e mais), acompanhe pendências de cada espaço e mantenha tudo sob controle.</p>
+            </div>
+            <div class="casadabel-phone-frame" style="order: 1;">
+              <img class="monzari-zoomable" src="/assets/images/casadabel/casadabel-tela-minha-casa.webp?v=20261231" alt="Captura real da tela Minha Casa com ambientes no Casa da Bel" width="412" height="915" loading="lazy">
+            </div>
+          </div>
+
+          <!-- 03: AGENDA DIÁRIA, SEMANAL E MENSAL -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: center; background: var(--color-surface-elevated); padding: 2rem 2.25rem; border-radius: 20px; border: 1px solid var(--color-border-subtle);">
+            <div>
+              <span class="casadabel-accent" style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.4rem;" data-i18n="autoContent.portfolio_casadabel.f3_tag">03 • AGENDA INTELIGENTE</span>
+              <h3 style="font-size: 1.6rem; margin-bottom: 0.85rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_casadabel.f3_title">Planejamento Diário, Semanal e Mensal</h3>
+              <p style="color: var(--color-text-secondary); line-height: 1.65; margin: 0;" data-i18n="autoContent.portfolio_casadabel.f3_desc">Alterne entre visão diária, semanal e mensal no calendário integrado. Conclua, adie ou ignore ocorrências individuais de tarefas recorrentes sem perder as próximas datas e sem acumular atrasos.</p>
+            </div>
+            <div class="casadabel-phone-frame">
+              <img class="monzari-zoomable" src="/assets/images/casadabel/casadabel-tela-agenda.webp?v=20261231" alt="Captura real da tela Agenda no aplicativo Casa da Bel" width="412" height="915" loading="lazy">
+            </div>
+          </div>
+
+          <!-- 04: BIBLIOTECA DE 100 TAREFAS -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; align-items: center; background: var(--color-surface-elevated); padding: 2rem 2.25rem; border-radius: 20px; border: 1px solid var(--color-border-subtle);">
+            <div style="order: 2;">
+              <span class="casadabel-accent" style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.4rem;" data-i18n="autoContent.portfolio_casadabel.f4_tag">04 • BIBLIOTECA &amp; CATEGORIAS</span>
+              <h3 style="font-size: 1.6rem; margin-bottom: 0.85rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_casadabel.f4_title">Biblioteca com 100 Tarefas Sugeridas</h3>
+              <p style="color: var(--color-text-secondary); line-height: 1.65; margin: 0;" data-i18n="autoContent.portfolio_casadabel.f4_desc">Comece rapidamente escolhendo tarefas da biblioteca oficial com 100 sugestões organizadas por categoria e ambiente, além de 10 categorias iniciais e gerenciador completo para personalizar sua rotina.</p>
+            </div>
+            <div class="casadabel-phone-frame" style="order: 1;">
+              <img class="monzari-zoomable" src="/assets/images/casadabel/casadabel-tela-biblioteca.webp?v=20261231" alt="Captura real da Biblioteca de Tarefas no aplicativo Casa da Bel" width="412" height="915" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 IDIOMAS DA CASA DA BEL -->
+    <section class="section" style="background: var(--color-bg-secondary); padding: 3.5rem 0;">
+      <div class="container">
+        <div style="background: var(--color-surface-elevated); border: 1px solid var(--color-border-subtle); border-radius: 24px; padding: 2.75rem 2rem; max-width: 1040px; margin: 0 auto;">
+          <div style="text-align: center; max-width: 740px; margin: 0 auto 2rem;">
+            <span class="badge casadabel-accent" style="background: rgba(162, 41, 98, 0.14); margin-bottom: 0.6rem; display: inline-block;" data-i18n="autoContent.portfolio_casadabel.lang_badge">INTERNACIONALIZAÇÃO NATIVA</span>
+            <h2 style="font-size: clamp(1.8rem, 3.5vw, 2.35rem); margin-bottom: 0.75rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_casadabel.lang_title">Suporte Completo a 10 Idiomas</h2>
+            <p style="color: var(--color-text-secondary); font-size: 1rem; line-height: 1.6; margin: 0;" data-i18n="autoContent.portfolio_casadabel.lang_sub">Interface, categorias, biblioteca de tarefas e formatação de datas localizadas em 10 idiomas, com suporte nativo RTL para o idioma árabe:</p>
+          </div>
+
+          <div class="shoplista-langs-grid" style="margin-bottom: 0;">
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/br.svg" alt="Português (BR)" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Português (BR)</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/gb.svg" alt="English" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>English</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/es.svg" alt="Español" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Español</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/fr.svg" alt="Français" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Français</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/de.svg" alt="Deutsch" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Deutsch</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/it.svg" alt="Italiano" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Italiano</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/nl.svg" alt="Nederlands" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Nederlands</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/pl.svg" alt="Polski" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>Polski</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/sa.svg" alt="العربية (RTL)" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>العربية (RTL)</strong></div>
+            <div class="shoplista-lang-card"><img src="/assets/icons/flags/in.svg" alt="हिन्दी (Hindi)" width="48" height="32" style="width:48px;height:32px;border-radius:4px;margin-bottom:0.6rem;object-fit:cover;" loading="lazy"><strong>हिन्दी (Hindi)</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA COMPACTA DE SCREENSHOTS REAIS (LIGHT MODE) -->
+    <section class="section" style="padding: 3.5rem 0;">
+      <div class="container">
+        <div style="text-align: center; max-width: 760px; margin: 0 auto 2.5rem;">
+          <span class="badge casadabel-accent" style="background: rgba(162, 41, 98, 0.14); margin-bottom: 0.6rem; display: inline-block;" data-i18n="autoContent.portfolio_casadabel.gal_badge">GALERIA OFICIAL • LIGHT MODE</span>
+          <h2 style="font-size: clamp(1.8rem, 3.5vw, 2.35rem); margin-bottom: 0.75rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_casadabel.gal_title">Progresso, Histórico e Personalização</h2>
+          <p style="color: var(--color-text-secondary); font-size: 1rem; margin: 0;" data-i18n="autoContent.portfolio_casadabel.gal_sub">Telas reais do aplicativo em modo claro. Toque ou clique para ampliar.</p>
+        </div>
+
+        <div class="casadabel-gallery-grid">
+          <figure class="casadabel-gallery-card">
+            <div class="casadabel-gallery-img-wrap">
+              <img class="monzari-zoomable" src="/assets/images/casadabel/casadabel-tela-progresso.webp?v=20261231" alt="Acompanhamento de progresso e conquistas na Casa da Bel" width="412" height="915" loading="lazy">
+            </div>
+            <figcaption style="padding: 0.75rem 0.4rem; text-align: center; font-size: 0.85rem; font-weight: 600; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_casadabel.cap_progresso">Progresso e Conquistas</figcaption>
+          </figure>
+          <figure class="casadabel-gallery-card">
+            <div class="casadabel-gallery-img-wrap">
+              <img class="monzari-zoomable" src="/assets/images/casadabel/casadabel-tela-historico.webp?v=20261231" alt="Histórico de tarefas concluídas na Casa da Bel" width="412" height="915" loading="lazy">
+            </div>
+            <figcaption style="padding: 0.75rem 0.4rem; text-align: center; font-size: 0.85rem; font-weight: 600; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_casadabel.cap_historico">Histórico de Tarefas</figcaption>
+          </figure>
+          <figure class="casadabel-gallery-card">
+            <div class="casadabel-gallery-img-wrap">
+              <img class="monzari-zoomable" src="/assets/images/casadabel/casadabel-tela-categorias.webp?v=20261231" alt="Categorias da biblioteca de tarefas na Casa da Bel" width="412" height="915" loading="lazy">
+            </div>
+            <figcaption style="padding: 0.75rem 0.4rem; text-align: center; font-size: 0.85rem; font-weight: 600; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_casadabel.cap_categorias">Categorias Personalizáveis</figcaption>
+          </figure>
+          <figure class="casadabel-gallery-card">
+            <div class="casadabel-gallery-img-wrap">
+              <img class="monzari-zoomable" src="/assets/images/casadabel/casadabel-tela-configuracoes.webp?v=20261231" alt="Configurações de tema, idioma, fonte e lembretes na Casa da Bel" width="412" height="915" loading="lazy">
+            </div>
+            <figcaption style="padding: 0.75rem 0.4rem; text-align: center; font-size: 0.85rem; font-weight: 600; color: var(--color-text-secondary);" data-i18n="autoContent.portfolio_casadabel.cap_config">Temas, Fontes e Idiomas</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- LINKS OFICIAIS, LEGAIS E ARTIGO + CTA COMERCIAL -->
+    <section class="section" style="padding: 4rem 0; background: var(--color-bg-secondary);">
+      <div class="container">
+        <div style="max-width: 960px; margin: 0 auto 2rem; background: var(--color-surface-elevated); border: 1px solid rgba(162, 41, 98, 0.3); border-radius: 20px; padding: 2rem 2.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;">
+          <div>
+            <span class="casadabel-accent" style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.35rem;" data-i18n="autoContent.portfolio_casadabel.legal_tag">SITE OFICIAL &amp; DOCUMENTAÇÃO</span>
+            <h3 style="font-size: 1.3rem; margin-bottom: 0.4rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_casadabel.legal_title">Canais Oficiais da Casa da Bel</h3>
+            <p style="color: var(--color-text-secondary); font-size: 0.92rem; margin: 0;" data-i18n="autoContent.portfolio_casadabel.legal_desc">Acesse o site dedicado do aplicativo, política de privacidade, termos de uso e suporte oficial.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+            <a href="https://casadabel.conexus.press/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background: #A22962 !important; border-color: #A22962 !important; color: #FFFFFF !important;" data-i18n="portfolio.casadabelBtnSite">Acessar Site Oficial ↗</a>
+            <a href="https://casadabel.conexus.press/privacy/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="portfolio.casadabelPrivacy">Privacidade</a>
+            <a href="https://casadabel.conexus.press/terms/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="portfolio.casadabelTerms">Termos de Uso</a>
+            <a href="https://casadabel.conexus.press/support/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="portfolio.casadabelSupport">Suporte</a>
+          </div>
+        </div>
+
+        <div style="max-width: 960px; margin: 0 auto 3rem; background: var(--color-surface-elevated); border: 1px solid var(--color-border-subtle); border-radius: 20px; padding: 2.5rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap;">
+          <div style="max-width: 560px;">
+            <span class="casadabel-accent" style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.5rem;" data-i18n="autoContent.portfolio_casadabel.blog_tag">ARTIGO COMPLETO NO BLOG</span>
+            <h3 style="font-size: 1.4rem; margin-bottom: 0.5rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_casadabel.blog_title">Casa da Bel: aplicativo gratuito de organização doméstica, tarefas e rotina familiar</h3>
+            <p style="color: var(--color-text-secondary); font-size: 0.95rem; line-height: 1.6; margin: 0;" data-i18n="autoContent.portfolio_casadabel.blog_desc">Leia o guia completo sobre como organizar tarefas por ambientes, usar recorrências inteligentes e manter a privacidade offline.</p>
+          </div>
+          <a href="/blog/casa-da-bel-aplicativo-organizacao-domestica/" class="btn btn-secondary" style="font-size: 0.95rem; padding: 0.75rem 1.5rem; white-space: nowrap;">
+            <span data-i18n="autoContent.portfolio_casadabel.blog_btn">Ler Artigo Completo →</span>
+          </a>
+        </div>
+
+        <div style="background: var(--color-surface-elevated); border-radius: 24px; padding: 3.5rem 2rem; border: 1px solid rgba(162, 41, 98, 0.3); text-align: center; max-width: 960px; margin: 0 auto;">
+          <h2 style="font-size: clamp(1.7rem, 3.8vw, 2.5rem); margin-bottom: 1rem; color: var(--color-text-main);" data-i18n="autoContent.portfolio_casadabel.comm_title">Quer desenvolver um aplicativo exclusivo para sua empresa?</h2>
+          <p style="font-size: 1.05rem; color: var(--color-text-secondary); max-width: 660px; margin: 0 auto 2rem;" data-i18n="autoContent.portfolio_casadabel.comm_desc">A CONEXUS Digital Solutions projeta, desenvolve e publica aplicativos Android sob medida com foco em usabilidade real, offline-first e conformidade com a Google Play.</p>
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <a href="https://wa.me/5541991569590?text=Ol%C3%A1!%20Vi%20o%20case%20do%20aplicativo%20Casa%20da%20Bel%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20aplicativo." target="_blank" rel="noopener noreferrer" data-whatsapp-key="serviceAppDev" class="btn btn-primary" style="padding: 0.9rem 2rem;" data-track="whatsapp_click" data-cta-position="casadabel_case_bottom">
+              <span data-i18n="autoContent.portfolio_casadabel.comm_btn_wa">Solicitar Orçamento de Aplicativo</span>
+            </a>
+            <a href="/servicos/desenvolvimento-de-aplicativos/" class="btn btn-secondary" style="padding: 0.9rem 2rem;">
+              <span data-i18n="autoContent.portfolio_casadabel.comm_btn_service">Ver Serviço de Aplicativos ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 CONEXUS. Todos os direitos reservados.</span>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="/politica-de-privacidade/" style="color: var(--color-text-muted);" data-i18n="footer.privacy">Política de Privacidade</a>
+          <a href="/termos-de-uso/" style="color: var(--color-text-muted);" data-i18n="footer.terms">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="monzari-lightbox" class="monzari-lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada da imagem">
+    <div class="monzari-lightbox-inner">
+      <button type="button" id="monzari-lightbox-close" class="monzari-lightbox-close" aria-label="Fechar ampliação">&times;</button>
+      <img id="monzari-lightbox-img" src="" alt="">
+    </div>
+  </div>
+  <script>
+    (function () {
+      var lb = document.getElementById('monzari-lightbox');
+      var lbImg = document.getElementById('monzari-lightbox-img');
+      var closeBtn = document.getElementById('monzari-lightbox-close');
+      if (!lb || !lbImg) return;
+      document.addEventListener('click', function (e) {
+        var img = e.target.closest('.monzari-zoomable');
+        if (img) {
+          lbImg.src = img.currentSrc || img.src;
+          lbImg.alt = img.alt || '';
+          lb.classList.add('is-open');
+          document.body.style.overflow = 'hidden';
+        } else if (e.target === lb || e.target === closeBtn) {
+          lb.classList.remove('is-open');
+          document.body.style.overflow = '';
+        }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && lb.classList.contains('is-open')) {
+          lb.classList.remove('is-open');
+          document.body.style.overflow = '';
+        }
+      });
+    })();
+  </script>
+  <script type="module" src="/src/js/main.js?v=20261116.10"></script>
+</body>
+</html>
