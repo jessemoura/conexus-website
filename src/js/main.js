@@ -3,7 +3,7 @@ import { initMobileMenu } from './mobileMenu.js?v=20261119.3';
 import { initTracking } from './tracking.js?v=20261119.3';
 import { initThemeToggle } from './themeToggle.js?v=20261119.3';
 import { initReviews } from './reviews.js?v=20261119.3';
-import { initI18n } from './i18n.js?v=20261119.3';
+import { initI18n } from './i18n.js?v=20270101.1';
 import { initCookieConsent } from './cookieConsent.js?v=20261119.3';
 
 function initAll() {
