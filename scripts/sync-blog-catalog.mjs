@@ -8,6 +8,11 @@ const rootDir = path.resolve(__dirname, '..');
 const blogDir = path.join(rootDir, 'blog');
 const blogIndexPath = path.join(blogDir, 'index.html');
 
+// Slugs legados redirecionados via 301 (.htaccess) que nunca devem gerar card no catálogo
+const EXCLUDED_REDIRECT_SLUGS = new Set([
+  'case-grana-aplicativo-gestao-financeira-google-play'
+]);
+
 export function syncBlogCatalog() {
   console.log('[sync-blog-catalog] Iniciando verificação e sincronização do catálogo do blog...');
 
@@ -15,15 +20,25 @@ export function syncBlogCatalog() {
     throw new Error(`[sync-blog-catalog] blog/index.html não encontrado em: ${blogIndexPath}`);
   }
 
-  // 1. Identificar todos os artigos válidos existentes no disco
+  // 1. Identificar todos os artigos válidos existentes no disco (excluindo redirecionamentos 301 legados)
   const postEntries = fs.readdirSync(blogDir, { withFileTypes: true })
     .filter(dirent => dirent.isDirectory())
     .map(dirent => dirent.name)
+    .filter(name => !EXCLUDED_REDIRECT_SLUGS.has(name))
     .filter(name => fs.existsSync(path.join(blogDir, name, 'index.html')));
 
   console.log(`[sync-blog-catalog] Total de diretórios de artigos detectados em /blog/: ${postEntries.length}`);
 
   let blogHtml = fs.readFileSync(blogIndexPath, 'utf8');
+
+  // 1B. Garantir que nenhum card de slug legado redirecionado (ex: GRANA) permaneça no HTML
+  for (const excludedSlug of EXCLUDED_REDIRECT_SLUGS) {
+    const excludedCardRegex = new RegExp(`(?:\\s*<!--\\s*CARD:\\s*${excludedSlug}\\s*-->)?\\s*<article class="card blog-post-card"[^>]*>[\\s\\S]*?href="/blog/${excludedSlug}/"[\\s\\S]*?<\\/article>`, 'g');
+    if (excludedCardRegex.test(blogHtml)) {
+      blogHtml = blogHtml.replace(excludedCardRegex, '');
+      console.log(`[sync-blog-catalog] Card legado redirecionado removido: ${excludedSlug}`);
+    }
+  }
 
   // 2. Limpar qualquer conteúdo órfão acidental após </html>
   const htmlCloseIdx = blogHtml.indexOf('</html>');

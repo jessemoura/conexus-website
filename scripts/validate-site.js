@@ -69,10 +69,10 @@ console.log('\n[TEST 3] Validação de SEO On-Page (Home)');
 const h1Matches = indexHtmlContent.match(/<h1[^>]*>([\s\S]*?)<\/h1>/gi) || [];
 assert(h1Matches.length === 1, `A Home possui exatamente 1 tag H1 (Encontrado: ${h1Matches.length}).`);
 
-const hasTitle = indexHtmlContent.includes('<title>Agência de Marketing Digital para Empresas | CONEXUS</title>');
-assert(hasTitle, 'Home contém o Title tag oficial exatamente como especificado no briefing.');
+const hasTitle = indexHtmlContent.includes('<title>Criação de Sites em Curitiba e São José dos Pinhais | CONEXUS</title>');
+assert(hasTitle, 'Home contém o Title tag oficial de Criação de Sites.');
 
-const hasMetaDesc = indexHtmlContent.includes('Websites profissionais, SEO, presença no Google, branding e redes sociais para empresas que querem fortalecer sua presença digital e gerar oportunidades.');
+const hasMetaDesc = indexHtmlContent.includes('Criação de sites profissionais em Curitiba e São José dos Pinhais. Sites modernos, rápidos, responsivos e otimizados para o Google. Solicite seu orçamento.');
 assert(hasMetaDesc, 'Home contém a Meta Description oficial exatamente como especificado.');
 
 const hasCanonical = indexHtmlContent.includes('<link rel="canonical" href="https://www.conexus.press/">') || indexHtmlContent.includes('<link rel="canonical" href="https://conexus.press/">');
@@ -399,14 +399,16 @@ const htmlCloseIdx = blogHtml.indexOf('</html>');
 const afterHtml = htmlCloseIdx !== -1 ? blogHtml.slice(htmlCloseIdx + '</html>'.length).trim() : '';
 assert(afterHtml.length === 0, 'blog/index.html não possui conteúdo órfão após o fechamento </html>.');
 
-// 2. Paridade entre diretórios e cards no grid
+// 2. Paridade entre diretórios únicos (excluindo slugs 301 legados) e cards no grid
+const EXCLUDED_REDIRECT_SLUGS = new Set(['case-grana-aplicativo-gestao-financeira-google-play']);
 const blogSubdirs = fs.readdirSync(path.join(rootDir, 'blog'), { withFileTypes: true })
   .filter(d => d.isDirectory())
+  .filter(d => !EXCLUDED_REDIRECT_SLUGS.has(d.name))
   .filter(d => fs.existsSync(path.join(rootDir, 'blog', d.name, 'index.html')));
 
 const gridMatch = blogHtml.match(/<div class="grid grid-3" id="blog-grid">([\s\S]*?)<\/section>/);
 const gridCards = gridMatch ? (gridMatch[1].match(/<article class="card blog-post-card"[^>]*>/g) || []) : [];
-assert(gridCards.length === blogSubdirs.length, `Total de cards no grid (${gridCards.length}) é exatamente igual ao número de diretórios de artigos (${blogSubdirs.length}).`);
+assert(gridCards.length === blogSubdirs.length, `Total de cards no grid (${gridCards.length}) é exatamente igual ao número de artigos únicos (${blogSubdirs.length}).`);
 assert(gridCards.length >= 182, `Total de artigos é no mínimo 182 (Encontrado: ${gridCards.length}).`);
 
 // 3. Botão do filtro exibe Todos (N) alinhado ao catálogo
@@ -419,6 +421,19 @@ assert(filterAllText === expectedFilterText, `Botão do filtro exibe exatamente 
 const hasCasaDaBelCard = gridMatch && gridMatch[1].includes('/blog/casa-da-bel-aplicativo-organizacao-domestica/');
 const hasCardapioCard = gridMatch && gridMatch[1].includes('/blog/cardapio-digital-com-whatsapp-vantagens/');
 assert(hasCasaDaBelCard && hasCardapioCard, 'Os artigos de Casa da Bel e Cardápio Digital com WhatsApp estão presentes no catálogo do blog.');
+
+// 5. Regressão: zero cards duplicados por URL canônica e zero cards legados do GRANA
+const cardArticleBlocks = gridMatch ? (gridMatch[1].match(/<article class="card blog-post-card"[\s\S]*?<\/article>/g) || []) : [];
+const cardTargetUrls = cardArticleBlocks.map(block => {
+  const m = block.match(/href="(\/blog\/[^"]+\/)"/);
+  return m ? m[1] : null;
+}).filter(Boolean);
+const uniqueCardUrls = new Set(cardTargetUrls);
+assert(uniqueCardUrls.size === cardTargetUrls.length && cardTargetUrls.length === gridCards.length, `Zero cards duplicados apontando para a mesma URL no blog (${uniqueCardUrls.size} únicos de ${cardTargetUrls.length}).`);
+const hasLegacyGranaCard = gridMatch && (gridMatch[1].includes('case-grana-aplicativo-gestao-financeira-google-play') || gridMatch[1].includes('01_grana_apresentacao.jpg'));
+assert(!hasLegacyGranaCard, 'Nenhum card legado/duplicado do GRANA existe no catálogo do blog.');
+const monzariCardCount = cardTargetUrls.filter(u => u === '/blog/case-monzari-aplicativo-gestao-financeira-google-play/').length;
+assert(monzariCardCount === 1, `Existe exatamente 1 card oficial do MONZARI no catálogo do blog (Encontrado: ${monzariCardCount}).`);
 
 // TEST 14: Auditoria Oficial de WhatsApp e Telefone CONEXUS (+55 41 99156-9590)
 console.log('\n[TEST 14] Auditoria de WhatsApp e Telefone Oficial (+55 41 99156-9590)');

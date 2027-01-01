@@ -55,6 +55,8 @@ const allHtmlFiles = getHtmlFiles(rootDir);
 const publicFiles = allHtmlFiles.filter(f => {
   if (path.basename(f).startsWith('preview-')) return false;
   if (f.includes('Case_Grana_CONEXUS')) return false;
+  if (f.includes('case-grana-aplicativo-gestao-financeira-google-play')) return false;
+  if (f.includes('portfolio/grana') || f.includes('portfolio\\grana')) return false;
   const content = fs.readFileSync(f, 'utf8');
   if (content.includes('robots" content="noindex') || content.includes("robots' content='noindex")) return false;
   return true;
