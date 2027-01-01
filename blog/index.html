@@ -25,7 +25,7 @@
   <noscript>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap">
   </noscript>
-  <link rel="stylesheet" href="/src/styles/components.css?v=20261230.04">
+  <link rel="stylesheet" href="/src/styles/components.css?v=20270101.2">
 
   <!-- ANTI-FOUC THEME DETECTION SCRIPT -->
   <script>
@@ -122,7 +122,7 @@
     }
   </style>
 </head>
-<body>
+<body data-i18n-page="blog">
   <!-- HEADER -->
   <header class="header">
     <div class="container header-container">
@@ -231,13 +231,13 @@
     <section class="section" style="padding-top: 1rem; padding-bottom: 2rem;">
       <div class="container text-center">
         <div class="blog-filter-container" style="display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem;">
-          <button class="filter-btn active" data-filter="all" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-cyan); background: var(--color-cyan-glow); color: var(--color-cyan); font-weight: 600; cursor: pointer; transition: all 0.2s ease;">Todos (184)</button>
-          <button class="filter-btn" data-filter="websites" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-muted); font-weight: 500; cursor: pointer; transition: all 0.2s ease;">Sites & Design</button>
-          <button class="filter-btn" data-filter="seo" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-muted); font-weight: 500; cursor: pointer; transition: all 0.2s ease;">SEO & Google</button>
-          <button class="filter-btn" data-filter="marketing" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-muted); font-weight: 500; cursor: pointer; transition: all 0.2s ease;">Marketing Digital</button>
-          <button class="filter-btn" data-filter="ia" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-muted); font-weight: 500; cursor: pointer; transition: all 0.2s ease;">Inteligência Artificial</button>
-          <button class="filter-btn" data-filter="business" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-muted); font-weight: 500; cursor: pointer; transition: all 0.2s ease;">Transformação Digital</button>
-          <button class="filter-btn" data-filter="tech" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-muted); font-weight: 500; cursor: pointer; transition: all 0.2s ease;">Crescimento & Tecnologia</button>
+          <button class="filter-btn active" data-filter="all" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-cyan); background: var(--color-cyan-glow); color: var(--color-cyan); font-weight: 600; cursor: pointer; transition: all 0.2s ease;" data-i18n="blog.filterAll">Todos (184)</button>
+          <button class="filter-btn" data-filter="websites" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-muted); font-weight: 500; cursor: pointer; transition: all 0.2s ease;" data-i18n="blog.filterWebsites">Sites & Design</button>
+          <button class="filter-btn" data-filter="seo" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-muted); font-weight: 500; cursor: pointer; transition: all 0.2s ease;" data-i18n="blog.filterSeo">SEO & Google</button>
+          <button class="filter-btn" data-filter="marketing" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-muted); font-weight: 500; cursor: pointer; transition: all 0.2s ease;" data-i18n="blog.filterMarketing">Marketing Digital</button>
+          <button class="filter-btn" data-filter="ia" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-muted); font-weight: 500; cursor: pointer; transition: all 0.2s ease;" data-i18n="blog.filterAi">Inteligência Artificial</button>
+          <button class="filter-btn" data-filter="business" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-muted); font-weight: 500; cursor: pointer; transition: all 0.2s ease;" data-i18n="blog.filterBusiness">Transformação Digital</button>
+          <button class="filter-btn" data-filter="tech" style="padding: 0.5rem 1.25rem; border-radius: 999px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-muted); font-weight: 500; cursor: pointer; transition: all 0.2s ease;" data-i18n="blog.filterTech">Crescimento & Tecnologia</button>
         </div>
       </div>
     </section>
@@ -4110,7 +4110,7 @@
   </a>
 
   <!-- SCRIPT BUNDLE & CLIENT-SIDE CATEGORY FILTER -->
-  <script type="module" src="/src/js/main.js?v=20261116.10"></script>
+  <script type="module" src="/src/js/main.js?v=20270101.2"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const filterBtns = document.querySelectorAll('.filter-btn');

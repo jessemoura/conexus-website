@@ -522,6 +522,36 @@ assert(
   'Dados estruturados Schema.org (Organization / ContactPoint) em Home, Contato e Sobre utilizam oficialmente +55-41-99156-9590.'
 );
 
+// [TEST 15] Auditoria de Versionamento e Cache-Busting de Recursos
+console.log('\n[TEST 15] Auditoria de Versionamento e Cache-Busting de Recursos');
+const syncMod = await import('./sync-asset-versions.mjs');
+const expectedAssetVer = syncMod.ASSET_VERSION;
+const staleAssetFiles = [];
+function auditAssetVersions(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      if (['dist', 'HOSTINGER-FINAL', 'node_modules', '.git', 'scratch', 'public'].includes(entry.name)) continue;
+      auditAssetVersions(full);
+    } else if (entry.isFile() && entry.name.endsWith('.html')) {
+      const txt = fs.readFileSync(full, 'utf8');
+      const mainMatches = [...txt.matchAll(/\/src\/js\/main\.js(?:\?v=([^"'>\s]+))?/g)];
+      const cssMatches = [...txt.matchAll(/\/src\/styles\/components\.css(?:\?v=([^"'>\s]+))?/g)];
+      if (mainMatches.some(m => m[1] !== expectedAssetVer) || cssMatches.some(m => m[1] !== expectedAssetVer)) {
+        staleAssetFiles.push(path.relative(rootDir, full).replace(/\\/g, '/'));
+      }
+    }
+  }
+}
+auditAssetVersions(rootDir);
+const i18nJsContent = fs.readFileSync(path.join(rootDir, 'src/js/i18n.js'), 'utf8');
+const hasVersionedDicts =
+  i18nJsContent.includes(`../i18n/pt.js?v=${expectedAssetVer}`) &&
+  i18nJsContent.includes(`../i18n/en.js?v=${expectedAssetVer}`) &&
+  i18nJsContent.includes(`../i18n/es.js?v=${expectedAssetVer}`);
+assert(staleAssetFiles.length === 0, `Todas as páginas HTML públicas utilizam ?v=${expectedAssetVer} em main.js e components.css (Desatualizadas: ${staleAssetFiles.length}).`);
+assert(hasVersionedDicts, `Dicionários PT/EN/ES em src/js/i18n.js utilizam cache-busting ?v=${expectedAssetVer}.`);
+
 // SUMÁRIO DOS TESTES
 console.log('\n====================================================');
 console.log(` RESULTADO DOS TESTES: ${passedTests}/${totalTests} PASSOU (${failedTests} FALHAS)`);

@@ -1,4 +1,4 @@
-import { initWhatsAppLinks } from './whatsapp.js?v=20261119.1';
+import { initWhatsAppLinks } from './whatsapp.js?v=20270101.2';
 
 export const defaultLanguage = 'pt';
 export const supportedLanguages = ['pt', 'en', 'es'];
@@ -13,7 +13,7 @@ let currentLanguage = defaultLanguage;
 let loadedDictionaries = {};
 
 // Versão para cache-busting rigoroso dos dicionários no CDN e navegadores
-export const I18N_DICT_VERSION = '20270101.1';
+export const I18N_DICT_VERSION = '20270101.2';
 
 let loadedArticles = {};
 
@@ -29,13 +29,13 @@ export async function loadDictionary(lang) {
   if (loadedDictionaries[lang]) return loadedDictionaries[lang];
   try {
     if (lang === 'pt') {
-      const mod = await import('../i18n/pt.js?v=20270101.1');
+      const mod = await import('../i18n/pt.js?v=20270101.2');
       loadedDictionaries.pt = mod.pt;
     } else if (lang === 'en') {
-      const mod = await import('../i18n/en.js?v=20270101.1');
+      const mod = await import('../i18n/en.js?v=20270101.2');
       loadedDictionaries.en = mod.en;
     } else if (lang === 'es') {
-      const mod = await import('../i18n/es.js?v=20270101.1');
+      const mod = await import('../i18n/es.js?v=20270101.2');
       loadedDictionaries.es = mod.es;
     }
   } catch (err) {

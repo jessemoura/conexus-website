@@ -108,10 +108,9 @@
 
   <!-- METRICOOL TRACKING -->
   <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"22550805668229d6afbaafda3c5a592a"})});</script>
-  <script type="module" crossorigin src="/assets/i18n.js_v_20261119-D1qVmQMS.js"></script>
   <script type="module" crossorigin src="/assets/cookieConsent-B5mWIJbD.js"></script>
-  <script type="module" crossorigin src="/assets/main.js_v_20261116-DLackXDV.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/abc-encantado_privacy-policy-BtcICt8j.css">
+  <script type="module" crossorigin src="/assets/main.js_v_20270101-CYKwDMad.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/components-BtcICt8j.css">
 </head>
 <body data-i18n-page="contato">
   <!-- HEADER -->
@@ -270,74 +269,74 @@
     <section class="section" id="formulario-proposta" style="padding-top: 3.5rem; padding-bottom: 4rem;">
       <div class="container" style="max-width: 860px;">
         <div class="section-header text-center" style="margin-bottom: 2.5rem;">
-          <span class="tag">SOLICITAR PROPOSTA</span>
-          <h2>Envie uma mensagem para a nossa equipe</h2>
-          <p class="section-subtitle">Preencha os campos abaixo com as informações do seu projeto. Retornamos em até 24 horas úteis com uma avaliação estratégica personalizada.</p>
+          <span class="tag" data-i18n="contactForm.tag">SOLICITAR PROPOSTA</span>
+          <h2 data-i18n="contactForm.title">Envie uma mensagem para a nossa equipe</h2>
+          <p class="section-subtitle" data-i18n="contactForm.subtitle">Preencha os campos abaixo com as informações do seu projeto. Retornamos em até 24 horas úteis com uma avaliação estratégica personalizada.</p>
         </div>
 
         <div style="background: var(--color-surface-elevated); padding: clamp(1.5rem, 4vw, 2.75rem); border-radius: 18px; border: 1px solid var(--color-border-subtle); box-shadow: var(--shadow-subtle);">
           <form id="contactForm" novalidate style="display: flex; flex-direction: column; gap: 1.5rem;">
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem;">
               <div>
-                <label for="contactName" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;">Nome Completo *</label>
-                <input type="text" id="contactName" name="name" required placeholder="Seu nome" style="width: 100%; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-main); font-size: 0.95rem; font-family: inherit;">
+                <label for="contactName" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;" data-i18n="contactForm.nameLabel">Nome Completo *</label>
+                <input type="text" id="contactName" name="name" required placeholder="Seu nome" data-i18n-attr="placeholder:contactForm.namePlaceholder" style="width: 100%; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-main); font-size: 0.95rem; font-family: inherit;">
               </div>
               <div>
-                <label for="contactCompany" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;">Nome da Empresa / Estabelecimento *</label>
-                <input type="text" id="contactCompany" name="company" required placeholder="Nome do seu negócio" style="width: 100%; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-main); font-size: 0.95rem; font-family: inherit;">
-              </div>
-            </div>
-
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem;">
-              <div>
-                <label for="contactEmail" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;">E-mail de Contato *</label>
-                <input type="email" id="contactEmail" name="email" required placeholder="seuemail@empresa.com.br" style="width: 100%; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-main); font-size: 0.95rem; font-family: inherit;">
-              </div>
-              <div>
-                <label for="contactPhone" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;">WhatsApp / Telefone com DDD *</label>
-                <input type="tel" id="contactPhone" name="phone" required placeholder="(41) 99999-9999" style="width: 100%; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-main); font-size: 0.95rem; font-family: inherit;">
+                <label for="contactCompany" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;" data-i18n="contactForm.companyLabel">Nome da Empresa / Estabelecimento *</label>
+                <input type="text" id="contactCompany" name="company" required placeholder="Nome do seu negócio" data-i18n-attr="placeholder:contactForm.companyPlaceholder" style="width: 100%; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-main); font-size: 0.95rem; font-family: inherit;">
               </div>
             </div>
 
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem;">
               <div>
-                <label for="contactCity" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;">Cidade / Estado</label>
-                <input type="text" id="contactCity" name="city" placeholder="Ex: São José dos Pinhais - PR" style="width: 100%; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-main); font-size: 0.95rem; font-family: inherit;">
+                <label for="contactEmail" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;" data-i18n="contactForm.emailLabel">E-mail de Contato *</label>
+                <input type="email" id="contactEmail" name="email" required placeholder="seuemail@empresa.com.br" data-i18n-attr="placeholder:contactForm.emailPlaceholder" style="width: 100%; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-main); font-size: 0.95rem; font-family: inherit;">
               </div>
               <div>
-                <label for="contactService" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;">Serviço de Maior Interesse *</label>
+                <label for="contactPhone" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;" data-i18n="contactForm.phoneLabel">WhatsApp / Telefone com DDD *</label>
+                <input type="tel" id="contactPhone" name="phone" required placeholder="(41) 99999-9999" data-i18n-attr="placeholder:contactForm.phonePlaceholder" style="width: 100%; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-main); font-size: 0.95rem; font-family: inherit;">
+              </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem;">
+              <div>
+                <label for="contactCity" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;" data-i18n="contactForm.cityLabel">Cidade / Estado</label>
+                <input type="text" id="contactCity" name="city" placeholder="Ex: São José dos Pinhais - PR" data-i18n-attr="placeholder:contactForm.cityPlaceholder" style="width: 100%; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-main); font-size: 0.95rem; font-family: inherit;">
+              </div>
+              <div>
+                <label for="contactService" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;" data-i18n="contactForm.serviceLabel">Serviço de Maior Interesse *</label>
                 <select id="contactService" name="service" required style="width: 100%; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-main); font-size: 0.95rem; font-family: inherit;">
-                  <option value="" disabled selected>Selecione uma opção...</option>
-                  <option value="Criação de Site Multipáginas">Criação de Site Multipáginas (Institucional)</option>
-                  <option value="Site One Page / Landing Page">Site One Page / Landing Page</option>
-                  <option value="Cardápio Digital & Gastronomia">Cardápio Digital & Catálogo Online (Gastronomia)</option>
-                  <option value="CONEXUS Guest Hub">CONEXUS Guest Hub (Pousadas & Hospedagens)</option>
-                  <option value="Redesign e Modernização de Sites Legados">Redesign de Site Antigo (Substituição de WordPress)</option>
-                  <option value="SEO para Empresas">SEO para Empresas (Busca Orgânica)</option>
-                  <option value="SEO Local & Google Maps">SEO Local & Perfil da Empresa no Google / Maps</option>
-                  <option value="Branding & Identidade Visual">Branding & Identidade Visual Corporativa</option>
-                  <option value="Gestão de Redes Sociais">Gestão de Redes Sociais</option>
-                  <option value="Desenvolvimento de Aplicativos">Desenvolvimento de Aplicativos Android</option>
-                  <option value="Outro Projeto Digital">Outro / Consultoria Integrada</option>
+                  <option value="" disabled selected data-i18n="contactForm.servicePlaceholder">Selecione uma opção...</option>
+                  <option value="Criação de Site Multipáginas" data-i18n="contactForm.optMulti">Criação de Site Multipáginas (Institucional)</option>
+                  <option value="Site One Page / Landing Page" data-i18n="contactForm.optOnePage">Site One Page / Landing Page</option>
+                  <option value="Cardápio Digital & Gastronomia" data-i18n="contactForm.optMenu">Cardápio Digital & Catálogo Online (Gastronomia)</option>
+                  <option value="CONEXUS Guest Hub" data-i18n="contactForm.optGuestHub">CONEXUS Guest Hub (Pousadas & Hospedagens)</option>
+                  <option value="Redesign e Modernização de Sites Legados" data-i18n="contactForm.optRedesign">Redesign de Site Antigo (Substituição de WordPress)</option>
+                  <option value="SEO para Empresas" data-i18n="contactForm.optSeo">SEO para Empresas (Busca Orgânica)</option>
+                  <option value="SEO Local & Google Maps" data-i18n="contactForm.optLocalSeo">SEO Local & Perfil da Empresa no Google / Maps</option>
+                  <option value="Branding & Identidade Visual" data-i18n="contactForm.optBranding">Branding & Identidade Visual Corporativa</option>
+                  <option value="Gestão de Redes Sociais" data-i18n="contactForm.optSocial">Gestão de Redes Sociais</option>
+                  <option value="Desenvolvimento de Aplicativos" data-i18n="contactForm.optApps">Desenvolvimento de Aplicativos Android</option>
+                  <option value="Outro Projeto Digital" data-i18n="contactForm.optOther">Outro / Consultoria Integrada</option>
                 </select>
               </div>
             </div>
 
             <div>
-              <label for="contactMessage" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;">Detalhes do Projeto ou Dúvidas *</label>
-              <textarea id="contactMessage" name="message" rows="4" required placeholder="Conte-nos brevemente o que sua empresa busca, prazos desejados ou se já possui um site..." style="width: 100%; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-main); font-size: 0.95rem; font-family: inherit; resize: vertical;"></textarea>
+              <label for="contactMessage" style="display: block; font-size: 0.9rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 0.4rem;" data-i18n="contactForm.messageLabel">Detalhes do Projeto ou Dúvidas *</label>
+              <textarea id="contactMessage" name="message" rows="4" required placeholder="Conte-nos brevemente o que sua empresa busca, prazos desejados ou se já possui um site..." data-i18n-attr="placeholder:contactForm.messagePlaceholder" style="width: 100%; padding: 0.85rem 1rem; border-radius: 8px; border: 1px solid var(--color-border-subtle); background: var(--color-surface-navy); color: var(--color-text-main); font-size: 0.95rem; font-family: inherit; resize: vertical;"></textarea>
             </div>
 
             <div id="formFeedback" style="display: none; padding: 1rem 1.25rem; border-radius: 8px; font-size: 0.95rem; line-height: 1.5;"></div>
 
             <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-top: 0.5rem;">
               <button type="submit" class="btn btn-primary" id="btnSubmitContact" style="padding: 0.9rem 2rem; font-size: 1rem; cursor: pointer;">
-                <span>Enviar Solicitação de Proposta</span>
+                <span data-i18n="contactForm.submitBtn">Enviar Solicitação de Proposta</span>
                 <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </button>
               <span style="font-size: 0.85rem; color: var(--color-text-muted);">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle; margin-right: 4px;"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                Seus dados estão protegidos sob a LGPD.
+                <span data-i18n="contactForm.lgpdNote">Seus dados estão protegidos sob a LGPD.</span>
               </span>
             </div>
           </form>
@@ -346,8 +345,8 @@
             <div style="width: 64px; height: 64px; border-radius: 50%; background: rgba(0, 191, 165, 0.15); color: #00BFA5; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 1.25rem;">
               <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
             </div>
-            <h3 style="color: var(--color-text-main); font-size: 1.4rem; margin-bottom: 0.75rem;">Solicitação Recebida com Sucesso!</h3>
-            <p id="successMsgText" style="color: var(--color-text-secondary); max-width: 580px; margin: 0 auto 1.5rem; line-height: 1.6;">
+            <h3 style="color: var(--color-text-main); font-size: 1.4rem; margin-bottom: 0.75rem;" data-i18n="contactForm.successTitle">Solicitação Recebida com Sucesso!</h3>
+            <p id="successMsgText" style="color: var(--color-text-secondary); max-width: 580px; margin: 0 auto 1.5rem; line-height: 1.6;" data-i18n="contactForm.successDesc">
               Obrigado pelo contato! Nossa equipe já registrou suas informações e retornará em até 24 horas úteis com uma avaliação sob medida.
             </p>
             <div id="quickWaBridge" style="margin-top: 1.25rem;">
